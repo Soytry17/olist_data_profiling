@@ -1,0 +1,15 @@
+1. Comprehensions
+What is it?
+A short, clean way to build a list, dict, or set — instead of writing a for loop.
+
+2. Generators
+What is it?
+Instead of building the whole list at once and storing it in memory, a generator produces one item at a time — only when you ask for it.
+
+Why useful in data engineering?
+When you have millions of rows, you don't want to load all into memory. Generator reads one row at a time.
+
+3. Decorators
+What is it?
+A decorator is a function that wraps another function to add extra behavior — without changing the original function's code.
+Think of it like a coffee cup sleeve ☕ — the sleeve adds grip and heat protection, but the coffee inside is still the same.

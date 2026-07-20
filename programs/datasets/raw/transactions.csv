@@ -1,0 +1,11 @@
+id, customer_name, amount, transaction_type, city
+1, Sokha Chan, 1500.00, DEPOSIT, Phnom Penh
+2,  Dara Kem , 200.50, WITHDRAWAL, Siem Reap
+3, Bopha Ly, , TRANSFER, Battambang
+4,  , 980.00, DEPOSIT, Phnom Penh
+5, Vanna Sok, 350.75, , Kampot
+6, Sreyla Pich , 120.00, WITHDRAWAL, 
+7,  Mono Rith, , , Siem Reap
+8, Chenda Im, 5000.00, DEPOSIT, Kampong Cham
+9,  , 75.25, TRANSFER, 
+10, Piseth Lim , 430.00, DEPOSIT, Phnom Penh

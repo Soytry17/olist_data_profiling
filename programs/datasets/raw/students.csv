@@ -1,0 +1,11 @@
+id, name, score, city
+1, Alice , 85, Phnom Penh
+2,  Bob, 92, Siem Reap
+3, Charlie , , Battambang
+4,  , 78, Phnom Penh
+5, Diana, 65, 
+6, Eve , 90, Siem Reap
+7, Frank,  , 
+8, Grace, 88, Battambang
+9,  , 55, Phnom Penh
+10, Heng , 70, Kampot
