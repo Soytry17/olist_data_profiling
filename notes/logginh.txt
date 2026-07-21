@@ -1,0 +1,87 @@
+A Logger is responsible for creating log messages that describe what is happening in the application. It helps developers understand events, errors, and execution flow.
+logger.info()
+
+↓
+
+Logger receives message
+
+↓
+
+Logger checks
+
+Current Level = INFO
+
+↓
+
+Should I print?
+
+↓
+
+YES
+
+↓
+
+Formatter
+
+↓
+
+Add time
+
+↓
+
+Add filename
+
+↓
+
+Add level
+
+↓
+
+Handler
+
+↓
+
+Console
+
+↓
+
+File
+
+↓
+
+Finished
+
+A Handler receives log records from a Logger and sends them to destinations such as a console, file, or external system.
+Logging configuration should be initialized once because it is a global application setting shared by all modules.
+
+Formatter controls:
+
+Timestamp
+Log level
+Logger name
+Message format
+File name
+Line number
+
+Better answer:
+
+Formatter defines the structure and appearance of log messages so developers can easily read and analyze them.
+
+Logger = Person writing a message
+
+Formatter = How the message is written
+
+Handler = Where the message is delivered
+
+Exception Handler = Person who handles problems
+
+logger.setLevel(logging.INFO)
+
+| Level      | Number | Meaning                                           |
+| ---------- | -----: | ------------------------------------------------- |
+| `DEBUG`    |     10 | Detailed information for developers               |
+| `INFO`     |     20 | Normal application progress                       |
+| `WARNING`  |     30 | Something unexpected but the program can continue |
+| `ERROR`    |     40 | A serious problem occurred                        |
+| `CRITICAL` |     50 | The application may not continue                  |
+| `NOTSET`   |      0 | No level set                                      |
