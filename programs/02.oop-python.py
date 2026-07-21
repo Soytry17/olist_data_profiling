@@ -20,6 +20,15 @@ class Transaction:
             self.city
         ]
 
+    def to_csv_row(self):
+        return [
+            self.id,
+            self.customer_name,
+            self.amount,
+            self.transaction_type,
+            self.city
+        ]
+
 
 class BaseExtracter(ABC):
     def __init__(self, file_path: str):
@@ -49,14 +58,19 @@ class BaseCleaner(ABC):
     def clean(self):
         pass
 
-class CSVClean(BaseCleaner):
+class CSVCleaner(BaseCleaner):
+    
+    def is_valid_row(self, row: list[str]) -> bool:
+        return len(row) == 5;
+
     def clean(self):
         for row in self.rows:
-    
+            if not self.is_valid_row(row):
+                raise ValueError(f"Invalid row: {row}")
             transaction = Transaction(id=int(row[0].strip()), customer_name = row[1].strip(), amount = float(row[2].strip()) if row[2].strip() else 0.0, transaction_type = row[3].strip(), city = row[4].strip())
             yield transaction
 
-class BaseLoander(ABC):
+class BaseLoader(ABC):
     def __init__(self, rows):
         self.rows = rows
 
@@ -64,7 +78,7 @@ class BaseLoander(ABC):
     def save(self, output_file: str):
         pass
 
-class CSVLoader(BaseLoander):
+class CSVLoader(BaseLoader):
     def save(self, output_file: str):
         with open(output_file, 'w', newline='', encoding='utf-8') as file:
             csv_writer = csv.writer(file)
@@ -87,7 +101,6 @@ def decorator(func):
         print("Starting the pipeline...")
         start_time = datetime.now()
         print(f"Start time: {start_time}")
-        duration: float = 0.0
         func(*args, **kwargs)
         end_time = datetime.now()
         duration = (end_time - start_time).total_seconds()
@@ -98,22 +111,33 @@ def decorator(func):
 
 
 class Pipeline:
-    def __init__(self, extracter: BaseExtracter, cleaner: BaseCleaner, loader: BaseLoander):
+    def __init__(
+        self,
+        extracter: BaseExtracter,
+        cleaner_cls: type[BaseCleaner],
+        loader_cls: type[BaseLoader],
+    ):
         self.extracter = extracter
-        self.cleaner = cleaner
-        self.loader = loader
+        self.cleaner_cls = cleaner_cls
+        self.loader_cls = loader_cls
+    @decorator
+    def run(self, output_file: str) -> None:
+        rows = self.extracter.extract()
+        cleaned = self.cleaner_cls(rows).clean()
+        self.loader_cls(cleaned).save(output_file)
 
-@decorator
+
+
 def main():
-    dataset_path:str = "./programs/datasets/raw/transactions.csv"
-    cleaned_path:str = "./programs/datasets/cleaned/transactions_cleaned.csv"
+    dataset_path: str = "./programs/datasets/raw/transactions.csv"
+    cleaned_path: str = "./programs/datasets/cleaned/transactions_cleaned.csv"
 
-    extracter = CSVExtracter(dataset_path)
-    rows = extracter.extract()
-    cleaner = CSVClean(rows)
-    cleaned_rows = cleaner.clean()
-    loader = CSVLoader(cleaned_rows)
-    loader.save(cleaned_path)
+    pipeline = Pipeline(
+        extracter=CSVExtracter(dataset_path),
+        cleaner_cls=CSVCleaner,
+        loader_cls=CSVLoader,
+    )
+    pipeline.run(cleaned_path)
 
 if __name__ == "__main__":
     main()
