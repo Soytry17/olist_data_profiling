@@ -1,0 +1,205 @@
+2026-07-24 15:11:00,167 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:11:01,447 | INFO     | extract.APIExtractor | Successfully extracted 4 records from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:11:01,451 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:11:02,188 | INFO     | extract.APIExtractor | Successfully extracted 4 records from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:11:02,188 | INFO     | transform.UserTransformer | Check null values in 4 records...
+2026-07-24 15:11:02,188 | INFO     | transform.UserTransformer | Check null values completed. 4 records are valid and 0 records failed validation.
+2026-07-24 15:11:02,188 | INFO     | transform.UserTransformer | Check date of birth range in 4 records...
+2026-07-24 15:11:02,188 | INFO     | transform.UserTransformer | Check date of birth range completed. 4 records are valid and 0 records failed validation.
+2026-07-24 15:11:02,188 | INFO     | transform.UserTransformer | Transforming 4 records...
+2026-07-24 15:11:02,188 | INFO     | transform.UserTransformer | Transformed 4 records.
+2026-07-24 15:11:02,188 | INFO     | load.CSVLoader | Successfully loaded 4 records into CSV file: programs/fetch_api/datas/cleaned/users_ready.csv
+2026-07-24 15:49:48,608 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:49:50,263 | INFO     | extract.APIExtractor | Successfully extracted 4 records from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:49:50,263 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:51:17,508 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:51:18,856 | INFO     | extract.APIExtractor | Successfully extracted 4 records from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:51:18,856 | INFO     | transform.UserTransformer | Transforming 4 records...
+2026-07-24 15:51:18,856 | INFO     | transform.UserTransformer | Transformed 4 records.
+2026-07-24 15:51:18,856 | INFO     | Pipeline.pipeline | Starting the ETL pipeline...
+2026-07-24 15:51:18,856 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:51:19,583 | INFO     | extract.APIExtractor | Successfully extracted 4 records from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 15:51:19,583 | ERROR    | Pipeline.pipeline | An error occurred during the ETL pipeline: UserTransformer.validate() takes 1 positional argument but 2 were given
+2026-07-24 16:21:01,899 | ERROR    | __main__ | Application terminated unexpectedly.
+Traceback (most recent call last):
+  File "D:\Dataset\python\python-expert\programs\fetch_api\main.py", line 14, in main
+    transformer=UserTransformer(),
+                ^^^^^^^^^^^^^^^^^
+TypeError: UserTransformer.__init__() missing 1 required positional argument: 'data'
+2026-07-24 16:26:01,941 | ERROR    | __main__ | Application terminated unexpectedly.
+Traceback (most recent call last):
+  File "D:\Dataset\python\python-expert\programs\fetch_api\main.py", line 15, in main
+    loader=CSVLoader(),
+           ^^^^^^^^^^^
+TypeError: CSVLoader.__init__() missing 2 required positional arguments: 'data' and 'file_path'
+2026-07-24 16:28:58,311 | ERROR    | __main__ | Application terminated unexpectedly.
+Traceback (most recent call last):
+  File "D:\Dataset\python\python-expert\programs\fetch_api\main.py", line 17, in main
+    pipeline.run()
+    ^^^^^^^^^^^^
+AttributeError: 'Pipeline' object has no attribute 'run'
+2026-07-24 16:29:15,943 | INFO     | Pipeline.pipeline | Starting the ETL pipeline...
+2026-07-24 16:29:15,943 | INFO     | extract.APIExtractor | Starting data extraction from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 16:29:17,295 | INFO     | extract.APIExtractor | Successfully extracted 4 records from API: https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users
+2026-07-24 16:29:17,297 | INFO     | transform.UserTransformer | Check null values in 4 records...
+2026-07-24 16:29:17,301 | INFO     | transform.UserTransformer | Check null values completed. 4 records are valid and 0 records failed validation.
+2026-07-24 16:29:17,301 | INFO     | transform.UserTransformer | Check date of birth range in 4 records...
+2026-07-24 16:29:17,302 | INFO     | transform.UserTransformer | Check date of birth range completed. 4 records are valid and 0 records failed validation.
+2026-07-24 16:29:17,302 | INFO     | transform.UserTransformer | Transforming 4 records...
+2026-07-24 16:29:17,303 | INFO     | transform.UserTransformer | Transformed 4 records.
+2026-07-24 16:29:17,304 | INFO     | load.CSVLoader | Successfully loaded 4 records into CSV file: programs/fetch_api/datas/cleaned/users_ready.csv
+2026-07-24 16:29:17,305 | INFO     | Pipeline.pipeline | ETL pipeline completed successfully.
+2026-07-27 14:49:45,896 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:49:45,896 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:49:46,457 | INFO     | __main__ | Fetched 10 post from page 1.
+2026-07-27 14:49:46,457 | INFO     | __main__ | Total users fetched so far: 10
+2026-07-27 14:49:46,457 | INFO     | __main__ | Fetching page 2 of users from API
+2026-07-27 14:49:47,105 | INFO     | __main__ | Fetched 10 post from page 2.
+2026-07-27 14:49:47,105 | INFO     | __main__ | Total users fetched so far: 20
+2026-07-27 14:49:47,105 | INFO     | __main__ | Fetching page 3 of users from API
+2026-07-27 14:49:47,445 | INFO     | __main__ | Fetched 10 post from page 3.
+2026-07-27 14:49:47,445 | INFO     | __main__ | Total users fetched so far: 30
+2026-07-27 14:49:47,445 | INFO     | __main__ | Fetching page 4 of users from API
+2026-07-27 14:49:47,863 | INFO     | __main__ | Fetched 10 post from page 4.
+2026-07-27 14:49:47,863 | INFO     | __main__ | Total users fetched so far: 40
+2026-07-27 14:49:47,863 | INFO     | __main__ | Fetching page 5 of users from API
+2026-07-27 14:49:48,377 | INFO     | __main__ | Fetched 10 post from page 5.
+2026-07-27 14:49:48,377 | INFO     | __main__ | Total users fetched so far: 50
+2026-07-27 14:49:48,377 | INFO     | __main__ | Fetching page 6 of users from API
+2026-07-27 14:49:48,733 | INFO     | __main__ | Fetched 10 post from page 6.
+2026-07-27 14:49:48,733 | INFO     | __main__ | Total users fetched so far: 60
+2026-07-27 14:49:48,733 | INFO     | __main__ | Fetching page 7 of users from API
+2026-07-27 14:49:49,072 | INFO     | __main__ | Fetched 10 post from page 7.
+2026-07-27 14:49:49,072 | INFO     | __main__ | Total users fetched so far: 70
+2026-07-27 14:49:49,072 | INFO     | __main__ | Fetching page 8 of users from API
+2026-07-27 14:49:49,417 | INFO     | __main__ | Fetched 10 post from page 8.
+2026-07-27 14:49:49,417 | INFO     | __main__ | Total users fetched so far: 80
+2026-07-27 14:49:49,417 | INFO     | __main__ | Fetching page 9 of users from API
+2026-07-27 14:49:49,752 | INFO     | __main__ | Fetched 10 post from page 9.
+2026-07-27 14:49:49,752 | INFO     | __main__ | Total users fetched so far: 90
+2026-07-27 14:49:49,752 | INFO     | __main__ | Fetching page 10 of users from API
+2026-07-27 14:49:50,077 | INFO     | __main__ | Fetched 10 post from page 10.
+2026-07-27 14:49:50,077 | INFO     | __main__ | Total users fetched so far: 100
+2026-07-27 14:49:50,078 | INFO     | __main__ | Fetching page 11 of users from API
+2026-07-27 14:49:50,407 | INFO     | __main__ | No more post to fetch.
+2026-07-27 14:49:50,407 | INFO     | __main__ | Finished fetching users. Total users fetched: 100
+2026-07-27 14:54:52,534 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:54:52,534 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:54:53,047 | INFO     | __main__ | Fetched 10 post from page 1.
+2026-07-27 14:54:53,047 | INFO     | __main__ | Total users fetched so far: 10
+2026-07-27 14:54:53,047 | INFO     | __main__ | Fetching page 2 of users from API
+2026-07-27 14:54:53,440 | INFO     | __main__ | Fetched 10 post from page 2.
+2026-07-27 14:54:53,440 | INFO     | __main__ | Total users fetched so far: 20
+2026-07-27 14:54:53,440 | INFO     | __main__ | Fetching page 3 of users from API
+2026-07-27 14:54:53,826 | INFO     | __main__ | Fetched 10 post from page 3.
+2026-07-27 14:54:53,826 | INFO     | __main__ | Total users fetched so far: 30
+2026-07-27 14:54:53,826 | INFO     | __main__ | Fetching page 4 of users from API
+2026-07-27 14:54:54,255 | INFO     | __main__ | Fetched 10 post from page 4.
+2026-07-27 14:54:54,257 | INFO     | __main__ | Total users fetched so far: 40
+2026-07-27 14:54:54,257 | INFO     | __main__ | Fetching page 5 of users from API
+2026-07-27 14:54:54,727 | INFO     | __main__ | Fetched 10 post from page 5.
+2026-07-27 14:54:54,729 | INFO     | __main__ | Total users fetched so far: 50
+2026-07-27 14:54:54,729 | INFO     | __main__ | Fetching page 6 of users from API
+2026-07-27 14:54:55,454 | INFO     | __main__ | Fetched 10 post from page 6.
+2026-07-27 14:54:55,454 | INFO     | __main__ | Total users fetched so far: 60
+2026-07-27 14:54:55,454 | INFO     | __main__ | Fetching page 7 of users from API
+2026-07-27 14:54:55,940 | INFO     | __main__ | Fetched 10 post from page 7.
+2026-07-27 14:54:55,940 | INFO     | __main__ | Total users fetched so far: 70
+2026-07-27 14:54:55,940 | INFO     | __main__ | Fetching page 8 of users from API
+2026-07-27 14:54:56,346 | INFO     | __main__ | Fetched 10 post from page 8.
+2026-07-27 14:54:56,346 | INFO     | __main__ | Total users fetched so far: 80
+2026-07-27 14:54:56,347 | INFO     | __main__ | Fetching page 9 of users from API
+2026-07-27 14:54:56,737 | INFO     | __main__ | Fetched 10 post from page 9.
+2026-07-27 14:54:56,737 | INFO     | __main__ | Total users fetched so far: 90
+2026-07-27 14:54:56,737 | INFO     | __main__ | Fetching page 10 of users from API
+2026-07-27 14:54:57,118 | INFO     | __main__ | Fetched 10 post from page 10.
+2026-07-27 14:54:57,118 | INFO     | __main__ | Total users fetched so far: 100
+2026-07-27 14:54:57,118 | INFO     | __main__ | Fetching page 11 of users from API
+2026-07-27 14:54:57,439 | INFO     | __main__ | No more post to fetch.
+2026-07-27 14:54:57,439 | INFO     | __main__ | Finished fetching users. Total users fetched: 100
+2026-07-27 14:55:33,736 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:55:33,736 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:55:34,098 | INFO     | __main__ | Fetched 10 post from page 1.
+2026-07-27 14:55:34,099 | INFO     | __main__ | Total users fetched so far: 10
+2026-07-27 14:55:34,099 | INFO     | __main__ | Fetching page 2 of users from API
+2026-07-27 14:55:34,427 | INFO     | __main__ | Fetched 10 post from page 2.
+2026-07-27 14:55:34,427 | INFO     | __main__ | Total users fetched so far: 20
+2026-07-27 14:55:34,427 | INFO     | __main__ | Fetching page 3 of users from API
+2026-07-27 14:55:34,746 | INFO     | __main__ | Fetched 10 post from page 3.
+2026-07-27 14:55:34,746 | INFO     | __main__ | Total users fetched so far: 30
+2026-07-27 14:55:34,746 | INFO     | __main__ | Fetching page 4 of users from API
+2026-07-27 14:55:35,111 | INFO     | __main__ | Fetched 10 post from page 4.
+2026-07-27 14:55:35,111 | INFO     | __main__ | Total users fetched so far: 40
+2026-07-27 14:55:35,111 | INFO     | __main__ | Fetching page 5 of users from API
+2026-07-27 14:55:35,477 | INFO     | __main__ | Fetched 10 post from page 5.
+2026-07-27 14:55:35,479 | INFO     | __main__ | Total users fetched so far: 50
+2026-07-27 14:55:35,479 | INFO     | __main__ | Fetching page 6 of users from API
+2026-07-27 14:55:35,812 | INFO     | __main__ | Fetched 10 post from page 6.
+2026-07-27 14:55:35,814 | INFO     | __main__ | Total users fetched so far: 60
+2026-07-27 14:55:35,814 | INFO     | __main__ | Fetching page 7 of users from API
+2026-07-27 14:55:36,156 | INFO     | __main__ | Fetched 10 post from page 7.
+2026-07-27 14:55:36,156 | INFO     | __main__ | Total users fetched so far: 70
+2026-07-27 14:55:36,156 | INFO     | __main__ | Fetching page 8 of users from API
+2026-07-27 14:55:36,550 | INFO     | __main__ | Fetched 10 post from page 8.
+2026-07-27 14:55:36,550 | INFO     | __main__ | Total users fetched so far: 80
+2026-07-27 14:55:36,550 | INFO     | __main__ | Fetching page 9 of users from API
+2026-07-27 14:55:36,938 | INFO     | __main__ | Fetched 10 post from page 9.
+2026-07-27 14:55:36,938 | INFO     | __main__ | Total users fetched so far: 90
+2026-07-27 14:55:36,938 | INFO     | __main__ | Fetching page 10 of users from API
+2026-07-27 14:55:37,256 | INFO     | __main__ | Fetched 10 post from page 10.
+2026-07-27 14:55:37,256 | INFO     | __main__ | Total users fetched so far: 100
+2026-07-27 14:55:37,256 | INFO     | __main__ | Fetching page 11 of users from API
+2026-07-27 14:55:37,638 | INFO     | __main__ | No more post to fetch.
+2026-07-27 14:55:37,640 | INFO     | __main__ | Finished fetching users. Total users fetched: 100
+2026-07-27 14:57:34,923 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:57:34,923 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:57:38,323 | ERROR    | __main__ | Error occurred while fetching users: HTTPSConnectionPool(host='jsonplaceholder.typicode.comd', port=443): Max retries exceeded with url: /posts?_page=1&_limit=10 (Caused by NameResolutionError("HTTPSConnection(host='jsonplaceholder.typicode.comd', port=443): Failed to resolve 'jsonplaceholder.typicode.comd' ([Errno 11001] getaddrinfo failed)"))
+2026-07-27 14:57:38,323 | INFO     | __main__ | Finished fetching users. Total users fetched: 0
+2026-07-27 14:59:00,372 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:59:00,372 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:59:01,502 | ERROR    | __main__ | Error occurred while fetching users: 503 Server Error: Service Temporarily Unavailable for url: https://httpbin.org/status/429
+2026-07-27 14:59:01,502 | INFO     | __main__ | Finished fetching users. Total users fetched: 0
+2026-07-27 14:59:10,411 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:59:10,411 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:59:11,425 | ERROR    | __main__ | Error occurred while fetching users: 503 Server Error: Service Temporarily Unavailable for url: https://httpbin.org/status/500
+2026-07-27 14:59:11,427 | INFO     | __main__ | Finished fetching users. Total users fetched: 0
+2026-07-27 14:59:19,154 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:59:19,154 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:59:20,206 | ERROR    | __main__ | Error occurred while fetching users: 503 Server Error: Service Temporarily Unavailable for url: https://httpbin.org/status/404
+2026-07-27 14:59:20,208 | INFO     | __main__ | Finished fetching users. Total users fetched: 0
+2026-07-27 14:59:29,011 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:59:29,011 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:59:35,949 | INFO     | __main__ | Starting the user fetching process.
+2026-07-27 14:59:35,949 | INFO     | __main__ | Fetching page 1 of users from API
+2026-07-27 14:59:36,341 | INFO     | __main__ | Fetched 10 post from page 1.
+2026-07-27 14:59:36,341 | INFO     | __main__ | Total users fetched so far: 10
+2026-07-27 14:59:36,341 | INFO     | __main__ | Fetching page 2 of users from API
+2026-07-27 14:59:36,623 | INFO     | __main__ | Fetched 10 post from page 2.
+2026-07-27 14:59:36,623 | INFO     | __main__ | Total users fetched so far: 20
+2026-07-27 14:59:36,623 | INFO     | __main__ | Fetching page 3 of users from API
+2026-07-27 14:59:37,081 | INFO     | __main__ | Fetched 10 post from page 3.
+2026-07-27 14:59:37,081 | INFO     | __main__ | Total users fetched so far: 30
+2026-07-27 14:59:37,081 | INFO     | __main__ | Fetching page 4 of users from API
+2026-07-27 14:59:37,378 | INFO     | __main__ | Fetched 10 post from page 4.
+2026-07-27 14:59:37,378 | INFO     | __main__ | Total users fetched so far: 40
+2026-07-27 14:59:37,378 | INFO     | __main__ | Fetching page 5 of users from API
+2026-07-27 14:59:37,662 | INFO     | __main__ | Fetched 10 post from page 5.
+2026-07-27 14:59:37,662 | INFO     | __main__ | Total users fetched so far: 50
+2026-07-27 14:59:37,662 | INFO     | __main__ | Fetching page 6 of users from API
+2026-07-27 14:59:38,059 | INFO     | __main__ | Fetched 10 post from page 6.
+2026-07-27 14:59:38,061 | INFO     | __main__ | Total users fetched so far: 60
+2026-07-27 14:59:38,061 | INFO     | __main__ | Fetching page 7 of users from API
+2026-07-27 14:59:38,434 | INFO     | __main__ | Fetched 10 post from page 7.
+2026-07-27 14:59:38,434 | INFO     | __main__ | Total users fetched so far: 70
+2026-07-27 14:59:38,434 | INFO     | __main__ | Fetching page 8 of users from API
+2026-07-27 14:59:38,751 | INFO     | __main__ | Fetched 10 post from page 8.
+2026-07-27 14:59:38,751 | INFO     | __main__ | Total users fetched so far: 80
+2026-07-27 14:59:38,751 | INFO     | __main__ | Fetching page 9 of users from API
+2026-07-27 14:59:39,051 | INFO     | __main__ | Fetched 10 post from page 9.
+2026-07-27 14:59:39,051 | INFO     | __main__ | Total users fetched so far: 90
+2026-07-27 14:59:39,051 | INFO     | __main__ | Fetching page 10 of users from API
+2026-07-27 14:59:39,458 | INFO     | __main__ | Fetched 10 post from page 10.
+2026-07-27 14:59:39,458 | INFO     | __main__ | Total users fetched so far: 100
+2026-07-27 14:59:39,458 | INFO     | __main__ | Fetching page 11 of users from API
+2026-07-27 14:59:39,790 | INFO     | __main__ | No more post to fetch.
+2026-07-27 14:59:39,791 | INFO     | __main__ | Finished fetching users. Total users fetched: 100

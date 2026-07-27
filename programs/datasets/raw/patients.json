@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "full_name": "Sokha Chan",
+    "age": 28,
+    "blood_type": "A+",
+    "diagnosis": "Fever",
+    "admission_date": "2024-01-15",
+    "bill_amount": 150.0
+  },
+  {
+    "id": 2,
+    "full_name": "Dara Kem",
+    "age": 35,
+    "blood_type": "B-",
+    "diagnosis": "Diabetes",
+    "admission_date": "2024-02-20",
+    "bill_amount": 320.5
+  },
+  {
+    "id": 3,
+    "full_name": "Bopha Ly",
+    "age": 24,
+    "blood_type": "O+",
+    "diagnosis": null,
+    "admission_date": "2024-03-10",
+    "bill_amount": 200.0
+  },
+  {
+    "id": 4,
+    "full_name": null,
+    "age": 42,
+    "blood_type": "AB+",
+    "diagnosis": "Hypertension",
+    "admission_date": "2024-01-28",
+    "bill_amount": 410.0
+  },
+  {
+    "id": 5,
+    "full_name": "Vanna Sok",
+    "age": -5,
+    "blood_type": "A-",
+    "diagnosis": "Asthma",
+    "admission_date": "2024-04-05",
+    "bill_amount": 180.0
+  },
+  {
+    "id": 6,
+    "full_name": "Sreyla Pich",
+    "age": 29,
+    "blood_type": null,
+    "diagnosis": "Fever",
+    "admission_date": "2024-02-14",
+    "bill_amount": -100.0
+  },
+  {
+    "id": 7,
+    "full_name": "Mono Rith",
+    "age": null,
+    "blood_type": "B+",
+    "diagnosis": "Diabetes",
+    "admission_date": null,
+    "bill_amount": null
+  },
+  {
+    "id": 8,
+    "full_name": "Chenda Im",
+    "age": 31,
+    "blood_type": "O-",
+    "diagnosis": "Hypertension",
+    "admission_date": "2024-03-22",
+    "bill_amount": 530.0
+  },
+  {
+    "id": 9,
+    "full_name": null,
+    "age": 27,
+    "blood_type": "A+",
+    "diagnosis": "Asthma",
+    "admission_date": "2024-01-09",
+    "bill_amount": 220.0
+  },
+  {
+    "id": 10,
+    "full_name": "Piseth Lim",
+    "age": 38,
+    "blood_type": "AB-",
+    "diagnosis": "Fever",
+    "admission_date": "2024-04-18",
+    "bill_amount": 175.0
+  }
+]
