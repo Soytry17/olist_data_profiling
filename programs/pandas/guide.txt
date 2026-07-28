@@ -1,0 +1,34 @@
+For EVERY table and EVERY column:
+
+📊 Basic Stats
+→ total rows
+→ total columns
+→ duplicate rows
+
+🔍 Per Column
+→ null count + null %
+→ unique values (cardinality)
+→ data type
+→ min / max / mean (for numbers)
+→ sample values
+
+⚠️ Data Quality Issues
+→ columns with high nulls (> 30%)
+→ columns that should be unique but aren't
+→ negative values where impossible
+→ date columns stored as strings
+
+9 Olist CSV files
+        ↓
+profiler.py runs on each file
+        ↓
+produces a summary per table
+        ↓
+outputs dq_report.html
+        ↓
+you read the report and know:
+  → which columns have nulls
+  → which joins are safe
+  → which columns need cleaning
+        ↓
+THEN you build your pipeline confidently

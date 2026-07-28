@@ -1,0 +1,11 @@
+id,customer_name,amount,city,department,month
+1,Sokha Chan,1500.00,Phnom Penh,Engineering,Jan
+2,Dara Kem,2200.50,Siem Reap,Marketing,Jan
+3,Bopha Ly,800.00,Phnom Penh,Engineering,Feb
+4,Vanna Sok,3100.00,Phnom Penh,HR,Feb
+5,Sreyla Pich,1800.00,Siem Reap,Finance,Mar
+6,Mono Rith,950.00,Battambang,Engineering,Jan
+7,Chenda Im,4500.00,Phnom Penh,Marketing,Mar
+8,Piseth Lim,2100.00,Siem Reap,HR,Feb
+9,Sokha Chan,750.00,Battambang,Finance,Mar
+10,Dara Kem,3300.00,Phnom Penh,Engineering,Jan

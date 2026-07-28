@@ -24,6 +24,14 @@
         "documentation": {}
     },
     {
+        "label": "ValidationError",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
         "label": "logging",
         "kind": 6,
         "isExtraImport": true,
@@ -95,6 +103,70 @@
         "description": "tenacity",
         "isExtraImport": true,
         "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "before_sleep_log",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "stop_after_attempt",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "wait_exponential",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
         "documentation": {}
     },
     {
@@ -184,6 +256,14 @@
         "importPath": "csv",
         "description": "csv",
         "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
         "documentation": {}
     },
     {
@@ -420,6 +500,14 @@
         "documentation": {}
     },
     {
+        "label": "Location",
+        "importPath": "src.model.location",
+        "description": "src.model.location",
+        "isExtraImport": true,
+        "detail": "src.model.location",
+        "documentation": {}
+    },
+    {
         "label": "dataclass",
         "importPath": "dataclasses",
         "description": "dataclasses",
@@ -445,34 +533,106 @@
     },
     {
         "label": "config",
-        "importPath": "programs.open_aq_air.src.config",
-        "description": "programs.open_aq_air.src.config",
+        "importPath": "src.config",
+        "description": "src.config",
         "isExtraImport": true,
-        "detail": "programs.open_aq_air.src.config",
+        "detail": "src.config",
         "documentation": {}
     },
     {
         "label": "config",
-        "importPath": "programs.open_aq_air.src.config",
-        "description": "programs.open_aq_air.src.config",
+        "importPath": "src.config",
+        "description": "src.config",
         "isExtraImport": true,
-        "detail": "programs.open_aq_air.src.config",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
         "documentation": {}
     },
     {
         "label": "QAExtractor",
-        "importPath": "programs.open_aq_air.src.extract.qa_extractor",
-        "description": "programs.open_aq_air.src.extract.qa_extractor",
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
         "isExtraImport": true,
-        "detail": "programs.open_aq_air.src.extract.qa_extractor",
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "isExtraImport": true,
+        "detail": "src.extract.qa_extractor",
         "documentation": {}
     },
     {
         "label": "setup_logging",
-        "importPath": "programs.open_aq_air.src.logger",
-        "description": "programs.open_aq_air.src.logger",
+        "importPath": "src.logger",
+        "description": "src.logger",
         "isExtraImport": true,
-        "detail": "programs.open_aq_air.src.logger",
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "isExtraImport": true,
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "isExtraImport": true,
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "isExtraImport": true,
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "isExtraImport": true,
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline",
         "documentation": {}
     },
     {
@@ -704,7 +864,7 @@
         "kind": 6,
         "importPath": "programs.open_aq_air.src.extract.qa_extractor",
         "description": "programs.open_aq_air.src.extract.qa_extractor",
-        "peekOfCode": "class BaseExtractor(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def extract(self, url):\n        pass\nclass QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    def extract(self, url):",
+        "peekOfCode": "class BaseExtractor(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def extract(self, url):\n        pass\nclass QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    @retry(stop=stop_after_attempt  (config.API_MAX_RETRIES), wait=wait_exponential(multiplier=1, min=1, max=10), before_sleep=before_sleep_log(logging.getLogger(__name__), logging.WARNING))",
         "detail": "programs.open_aq_air.src.extract.qa_extractor",
         "documentation": {}
     },
@@ -713,8 +873,26 @@
         "kind": 6,
         "importPath": "programs.open_aq_air.src.extract.qa_extractor",
         "description": "programs.open_aq_air.src.extract.qa_extractor",
-        "peekOfCode": "class QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    def extract(self, url):\n        try:\n            page = 1\n            max_page = 10\n            self.logger.info(f\"Extracting data from {url}\")\n            headers = {\n                \"X-API-Key\": config.API_KEY ",
+        "peekOfCode": "class QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    @retry(stop=stop_after_attempt  (config.API_MAX_RETRIES), wait=wait_exponential(multiplier=1, min=1, max=10), before_sleep=before_sleep_log(logging.getLogger(__name__), logging.WARNING))\n    def fetch_data(self, url, page):\n        headers = {\n            \"X-API-Key\": config.API_KEY \n        }\n        params = {\n            \"page\": page,",
         "detail": "programs.open_aq_air.src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "BaseLoader",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.load.loader",
+        "description": "programs.open_aq_air.src.load.loader",
+        "peekOfCode": "class BaseLoader(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def load(self, data, file_path):\n        pass\nclass QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):",
+        "detail": "programs.open_aq_air.src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.load.loader",
+        "description": "programs.open_aq_air.src.load.loader",
+        "peekOfCode": "class QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):\n        self.logger.info(f\"Starting Loading Data to File\")\n        file_path = Path(file_path)\n        file_path.parent.mkdir(parents=True, exist_ok=True)\n        flatted_data = []\n        if data:\n            for row in data:",
+        "detail": "programs.open_aq_air.src.load.loader",
         "documentation": {}
     },
     {
@@ -745,11 +923,29 @@
         "documentation": {}
     },
     {
+        "label": "BaseCleaner",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.transform.cleaner",
+        "description": "programs.open_aq_air.src.transform.cleaner",
+        "peekOfCode": "class BaseCleaner(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def clean_data(self, data):\n        pass\nclass QACleaner(BaseCleaner):   \n    def __init__(self):\n        super().__init__()\n    def clean_data(self, data):",
+        "detail": "programs.open_aq_air.src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.transform.cleaner",
+        "description": "programs.open_aq_air.src.transform.cleaner",
+        "peekOfCode": "class QACleaner(BaseCleaner):   \n    def __init__(self):\n        super().__init__()\n    def clean_data(self, data):\n        list_validated_records = []\n        list_failed_validation_records = []\n        list_cleaned_data = []\n        self.logger.info(\"Validating data\") \n        for row in data:\n            try:",
+        "detail": "programs.open_aq_air.src.transform.cleaner",
+        "documentation": {}
+    },
+    {
         "label": "Config",
         "kind": 6,
         "importPath": "programs.open_aq_air.src.config",
         "description": "programs.open_aq_air.src.config",
-        "peekOfCode": "class Config:\n    API_URL: str = os.getenv(\"API_URL\", \"\")\n    API_COUNTRY: str = os.getenv(\"API_COUNTRY\", \"\")\n    API_LIMIT: int = int(os.getenv(\"API_LIMIT\", \"10\"))\n    API_MAX_RETRIES: int = int(os.getenv(\"API_MAX_RETRIES\", \"3\"))\n    API_TIMEOUT: int = int(os.getenv(\"API_TIMEOUT\", \"10\"))\n    API_OUTPUT_PATH: str = os.getenv(\"API_OUTPUT_PATH\", \"./data/cleaned/\")\n    LOG_LEVEL: str = os.getenv(\"LOG_LEVEL\", \"INFO\")\n    LOG_FILE: str = os.getenv(\"LOG_FILE\", \"logs/pipeline.log\")\n    LOG_DIR: str = os.getenv(\"LOG_DIR\", \"logs\")",
+        "peekOfCode": "class Config:\n    API_URL: str = os.getenv(\"API_URL\", \"\")\n    API_COUNTRY: str = os.getenv(\"API_COUNTRY\", \"\")\n    API_LIMIT: int = int(os.getenv(\"API_LIMIT\", \"10\"))\n    API_MAX_RETRIES: int = int(os.getenv(\"API_MAX_RETRIES\", \"3\"))\n    API_TIMEOUT: int = int(os.getenv(\"API_TIMEOUT\", \"10\"))\n    OUTPUT_PATH: str = os.getenv(\"OUTPUT_PATH\", \"./data/cleaned/\")\n    LOG_LEVEL: str = os.getenv(\"LOG_LEVEL\", \"INFO\")\n    LOG_FILE: str = os.getenv(\"LOG_FILE\", \"logs/pipeline.log\")\n    LOG_DIR: str = os.getenv(\"LOG_DIR\", \"logs\")",
         "detail": "programs.open_aq_air.src.config",
         "documentation": {}
     },
@@ -790,12 +986,30 @@
         "documentation": {}
     },
     {
+        "label": "QAPipeline",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.pipeline",
+        "description": "programs.open_aq_air.src.pipeline",
+        "peekOfCode": "class QAPipeline():\n    def __init__(self, extractor, cleaner, loader):\n        self.extractor = extractor\n        self.cleaner = cleaner\n        self.loader = loader\n        self.logger = logging.getLogger(__name__)\n    def run_pipeline(self,url, output_path):\n        self.logger.info(\"Starting QA Pipeline\")\n        data = list(self.extractor.extract(url))\n        cleaned_data = self.cleaner.clean_data(data)",
+        "detail": "programs.open_aq_air.src.pipeline",
+        "documentation": {}
+    },
+    {
         "label": "main",
         "kind": 2,
         "importPath": "programs.open_aq_air.tests.test_extractor",
         "description": "programs.open_aq_air.tests.test_extractor",
-        "peekOfCode": "def main():\n    extractor = QAExtractor()\n    setup_logging()\n    for record in extractor.extract(config.API_URL):\n        print(len(record))\nif __name__ == \"__main__\":\n    main()",
+        "peekOfCode": "def main():\n    setup_logging()\n    extractor = QAExtractor()\n    cleaner = QACleaner()\n    loader = QALoader()\n    pipeline = QAPipeline()\n    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)\nif __name__ == \"__main__\":\n    main()",
         "detail": "programs.open_aq_air.tests.test_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.open_aq_air.main",
+        "description": "programs.open_aq_air.main",
+        "peekOfCode": "def main():\n    setup_logging()\n    pipeline = QAPipeline(\n        extractor=QAExtractor(),\n        cleaner=QACleaner(),\n        loader=QALoader()\n    )\n    pipeline.run_pipeline(\n        config.API_URL,\n        config.OUTPUT_PATH",
+        "detail": "programs.open_aq_air.main",
         "documentation": {}
     },
     {

@@ -524,3 +524,14 @@
 2026-07-28 14:11:20,954 | INFO     | src.load.loader | Starting Loading Data to File
 2026-07-28 14:11:20,956 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
 2026-07-28 14:11:20,957 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 14:13:19,917 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 14:13:19,918 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations11
+2026-07-28 14:13:21,028 | ERROR    | src.extract.qa_extractor | Error occurred while fetching data from https://api.openaq.org/v3/locations11 on page 1: 404 Client Error: Not Found for url: https://api.openaq.org/v3/locations11?page=1&limit=30
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 14:13:21,043 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 14:13:21,043 | WARNING  | src.load.loader | No data to load
+2026-07-28 14:13:21,043 | INFO     | src.pipeline | QA Pipeline Finished
