@@ -484,3 +484,43 @@
 2026-07-28 13:36:58,420 | INFO     | src.load.loader | Starting Loading Data to File
 2026-07-28 13:36:58,421 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
 2026-07-28 13:36:58,422 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 14:10:02,497 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 14:10:02,497 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 14:10:03,967 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 14:10:05,302 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 14:10:06,647 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 14:10:07,291 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 14:10:12,012 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 14:10:13,311 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 14:10:13,922 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 14:10:14,540 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 14:10:15,853 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 14:10:16,471 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 14:10:16,471 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:10:16,477 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 14:10:16,483 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 14:10:16,483 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 14:11:13,068 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 14:11:13,068 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 14:11:14,588 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 14:11:15,939 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 14:11:16,551 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 14:11:17,221 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 14:11:17,819 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 14:11:18,432 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 14:11:19,043 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 14:11:19,660 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 14:11:20,296 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 14:11:20,946 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 14:11:20,946 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 14:11:20,951 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:11:20,951 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 14:11:20,951 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 14:11:20,954 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:11:20,954 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 14:11:20,956 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 14:11:20,957 | INFO     | src.pipeline | QA Pipeline Finished

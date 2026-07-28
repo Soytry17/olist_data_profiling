@@ -57,22 +57,6 @@
         "documentation": {}
     },
     {
-        "label": "ABC",
-        "importPath": "abc",
-        "description": "abc",
-        "isExtraImport": true,
-        "detail": "abc",
-        "documentation": {}
-    },
-    {
-        "label": "abstractmethod",
-        "importPath": "abc",
-        "description": "abc",
-        "isExtraImport": true,
-        "detail": "abc",
-        "documentation": {}
-    },
-    {
         "label": "requests",
         "kind": 6,
         "isExtraImport": true,
@@ -339,7 +323,7 @@
         "kind": 6,
         "importPath": "src.load.loader",
         "description": "src.load.loader",
-        "peekOfCode": "class QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):\n        self.logger.info(f\"Starting Loading Data to File\")\n        file_path = Path(file_path)\n        file_path.parent.mkdir(parents=True, exist_ok=True)\n        file_exists = file_path.exists()\n        flatted_data = []\n        if data:",
+        "peekOfCode": "class QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):\n        self.logger.info(f\"Starting Loading Data to File\")\n        file_path = Path(file_path)\n        file_path.parent.mkdir(parents=True, exist_ok=True)\n        flatted_data = []\n        if data:\n            for row in data:",
         "detail": "src.load.loader",
         "documentation": {}
     },
@@ -434,20 +418,11 @@
         "documentation": {}
     },
     {
-        "label": "BasePipeline",
-        "kind": 6,
-        "importPath": "src.pipeline",
-        "description": "src.pipeline",
-        "peekOfCode": "class BasePipeline(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def run_pipeline(self, extractor, cleaner, loader, url, output_path):\n        pass\nclass QAPipeline(BasePipeline):\n    def __init__(self):\n        super().__init__()\n    def run_pipeline(self, extractor, cleaner, loader, url, output_path):",
-        "detail": "src.pipeline",
-        "documentation": {}
-    },
-    {
         "label": "QAPipeline",
         "kind": 6,
         "importPath": "src.pipeline",
         "description": "src.pipeline",
-        "peekOfCode": "class QAPipeline(BasePipeline):\n    def __init__(self):\n        super().__init__()\n    def run_pipeline(self, extractor, cleaner, loader, url, output_path):\n        self.logger.info(\"Starting QA Pipeline\")\n        extracted_data = extractor.extract(url)\n        cleaned_data = cleaner.clean_data(extracted_data)\n        loader.load(cleaned_data, output_path)\n        self.logger.info(\"QA Pipeline Finished\")",
+        "peekOfCode": "class QAPipeline():\n    def __init__(self, extractor, cleaner, loader):\n        self.extractor = extractor\n        self.cleaner = cleaner\n        self.loader = loader\n        self.logger = logging.getLogger(__name__)\n    def run_pipeline(self,url, output_path):\n        self.logger.info(\"Starting QA Pipeline\")\n        data = list(self.extractor.extract(url))\n        cleaned_data = self.cleaner.clean_data(data)",
         "detail": "src.pipeline",
         "documentation": {}
     },
@@ -465,7 +440,7 @@
         "kind": 2,
         "importPath": "main",
         "description": "main",
-        "peekOfCode": "def main():\n    setup_logging()\n    extractor = QAExtractor()\n    cleaner = QACleaner()\n    loader = QALoader()\n    pipeline = QAPipeline()\n    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)\nif __name__ == \"__main__\":\n    main()",
+        "peekOfCode": "def main():\n    setup_logging()\n    pipeline = QAPipeline(\n        extractor=QAExtractor(),\n        cleaner=QACleaner(),\n        loader=QALoader()\n    )\n    pipeline.run_pipeline(\n        config.API_URL,\n        config.OUTPUT_PATH",
         "detail": "main",
         "documentation": {}
     }

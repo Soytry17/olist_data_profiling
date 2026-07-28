@@ -9,11 +9,16 @@ from src.pipeline import QAPipeline
 def main():
 
     setup_logging()
-    extractor = QAExtractor()
-    cleaner = QACleaner()
-    loader = QALoader()
-    pipeline = QAPipeline()
-    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)
-
+   
+    pipeline = QAPipeline(
+        extractor=QAExtractor(),
+        cleaner=QACleaner(),
+        loader=QALoader()
+    )
+    pipeline.run_pipeline(
+        config.API_URL,
+        config.OUTPUT_PATH
+    )
+    
 if __name__ == "__main__":
     main()

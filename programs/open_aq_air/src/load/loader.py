@@ -18,7 +18,6 @@ class QALoader(BaseLoader):
         self.logger.info(f"Starting Loading Data to File")
         file_path = Path(file_path)
         file_path.parent.mkdir(parents=True, exist_ok=True)
-        file_exists = file_path.exists()
 
         flatted_data = []
         if data:
@@ -42,8 +41,7 @@ class QALoader(BaseLoader):
         try:
             with open(file_path, "w", newline="", encoding="utf-8") as csvfile:
                 writer = csv.DictWriter(csvfile, fieldnames=flatted_data[0].keys())
-                if not file_exists:
-                    writer.writeheader()
+                writer.writeheader()
                 writer.writerows(flatted_data)
             self.logger.info(f"Data loaded successfully to {file_path}")
         except FileNotFoundError as e:

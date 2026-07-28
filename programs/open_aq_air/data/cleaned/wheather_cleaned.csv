@@ -1,3 +1,4 @@
+id,name,country_name,country_code,latitude,longitude,timezone,isMobile,isMonitoring
 3,NMA - Nima,Ghana,GH,5.58389,-0.19968,Africa/Accra,False,True
 4,NMT - Nima,Ghana,GH,5.58165,-0.19898,Africa/Accra,False,True
 5,JTA - Jamestown,Ghana,GH,5.5401139,-0.2103972,Africa/Accra,False,True
@@ -99,7 +100,7 @@
 149,Ealing Horn Lane,United Kingdom,GB,51.51895,-0.265617,Europe/London,False,True
 150,London Haringey Priory Park South - UKA00568,United Kingdom,GB,51.58412799971813,-0.1252540000016108,Europe/London,False,True
 151,Tower Hamlets - Mile End Road,United Kingdom,GB,51.5225294860844,-0.0421550991900347,Europe/London,False,True
-152,Camden Kerbside - UKA00259,United Kingdom,GB,51.54420999974351,-0.17526899971392015,Europe/London,False,True
+152,Camden - Swiss Cottage,United Kingdom,GB,51.544219,-0.175284,Europe/London,False,True
 153,London Hillingdon - UKA00266,United Kingdom,GB,51.49632999971629,-0.4608609995824734,Europe/London,False,True
 154,London Marylebone Road - UKA00315,United Kingdom,GB,51.52252999942243,-0.15461100008049963,Europe/London,False,True
 155,Kensington and Chelsea - North Ken,United Kingdom,GB,51.5210467476039,-0.213492139585065,Europe/London,False,True
