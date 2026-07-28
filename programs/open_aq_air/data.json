@@ -1,0 +1,58 @@
+{
+  "id": 3,
+  "name": "NMA - Nima",
+  "locality": null,
+  "timezone": "Africa/Accra",
+  "country": {
+    "id": 152,
+    "code": "GH",
+    "name": "Ghana"
+  },
+  "owner": {
+    "id": 4,
+    "name": "Unknown Governmental Organization"
+  },
+  "provider": {
+    "id": 209,
+    "name": "Dr. Raphael E. Arku and Colleagues"
+  },
+  "isMobile": false,
+  "isMonitor": true,
+  "instruments": [
+    {
+      "id": 2,
+      "name": "Government Monitor"
+    }
+  ],
+  "sensors": [
+    {
+      "id": 6,
+      "name": "pm10 µg/m³",
+      "parameter": {
+        "id": 1,
+        "name": "pm10",
+        "units": "µg/m³",
+        "displayName": "PM10"
+      }
+    },
+    {
+      "id": 5,
+      "name": "pm25 µg/m³",
+      "parameter": {
+        "id": 2,
+        "name": "pm25",
+        "units": "µg/m³",
+        "displayName": "PM2.5"
+      }
+    }
+  ],
+  "coordinates": {
+    "latitude": 5.58389,
+    "longitude": -0.19968
+  },
+  "licenses": null,
+  "bounds": [-0.19968, 5.58389, -0.19968, 5.58389],
+  "distance": null,
+  "datetimeFirst": null,
+  "datetimeLast": null
+}

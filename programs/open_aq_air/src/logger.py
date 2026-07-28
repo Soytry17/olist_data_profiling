@@ -1,7 +1,7 @@
 import logging
 from pathlib import Path
+from src.config import config
 
-from programs.open_aq_air.src.config import config
 LOG_DIR = Path(config.LOG_DIR)
 LOG_DIR.mkdir(exist_ok=True)
 LOG_FILE = LOG_DIR / config.LOG_FILE

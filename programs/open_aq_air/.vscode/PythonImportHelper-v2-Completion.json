@@ -1,0 +1,472 @@
+[
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "stop_after_attempt",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "wait_exponential",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "before_sleep_log",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "csv",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "csv",
+        "description": "csv",
+        "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "field_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Location",
+        "importPath": "src.model.location",
+        "description": "src.model.location",
+        "isExtraImport": true,
+        "detail": "src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "isExtraImport": true,
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "isExtraImport": true,
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "isExtraImport": true,
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "isExtraImport": true,
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "isExtraImport": true,
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "isExtraImport": true,
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "BaseExtractor",
+        "kind": 6,
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "peekOfCode": "class BaseExtractor(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def extract(self, url):\n        pass\nclass QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    @retry(stop=stop_after_attempt  (config.API_MAX_RETRIES), wait=wait_exponential(multiplier=1, min=1, max=10), before_sleep=before_sleep_log(logging.getLogger(__name__), logging.WARNING))",
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "kind": 6,
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "peekOfCode": "class QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    @retry(stop=stop_after_attempt  (config.API_MAX_RETRIES), wait=wait_exponential(multiplier=1, min=1, max=10), before_sleep=before_sleep_log(logging.getLogger(__name__), logging.WARNING))\n    def fetch_data(self, url, page):\n        headers = {\n            \"X-API-Key\": config.API_KEY \n        }\n        params = {\n            \"page\": page,",
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "BaseLoader",
+        "kind": 6,
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "peekOfCode": "class BaseLoader(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def load(self, data, file_path):\n        pass\nclass QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):",
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "kind": 6,
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "peekOfCode": "class QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):\n        self.logger.info(f\"Starting Loading Data to File\")\n        file_path = Path(file_path)\n        file_path.parent.mkdir(parents=True, exist_ok=True)\n        file_exists = file_path.exists()\n        flatted_data = []\n        if data:",
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "Country",
+        "kind": 6,
+        "importPath": "src.model.location",
+        "description": "src.model.location",
+        "peekOfCode": "class Country(BaseModel):\n    code: str\n    name: str\nclass Coordinates(BaseModel):\n    latitude: float\n    longitude: float\nclass Location(BaseModel):\n    id: int\n    name: str\n    country: Country",
+        "detail": "src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "Coordinates",
+        "kind": 6,
+        "importPath": "src.model.location",
+        "description": "src.model.location",
+        "peekOfCode": "class Coordinates(BaseModel):\n    latitude: float\n    longitude: float\nclass Location(BaseModel):\n    id: int\n    name: str\n    country: Country\n    coordinates: Optional[Coordinates] = None\n    timezone: Optional[str] = None\n    isMobile: Optional[bool] = None",
+        "detail": "src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "Location",
+        "kind": 6,
+        "importPath": "src.model.location",
+        "description": "src.model.location",
+        "peekOfCode": "class Location(BaseModel):\n    id: int\n    name: str\n    country: Country\n    coordinates: Optional[Coordinates] = None\n    timezone: Optional[str] = None\n    isMobile: Optional[bool] = None\n    isMonitor: Optional[bool] = None\n    @field_validator(\"name\")\n    def validate_name(cls, value):",
+        "detail": "src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "BaseCleaner",
+        "kind": 6,
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "peekOfCode": "class BaseCleaner(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def clean_data(self, data):\n        pass\nclass QACleaner(BaseCleaner):   \n    def __init__(self):\n        super().__init__()\n    def clean_data(self, data):",
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "kind": 6,
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "peekOfCode": "class QACleaner(BaseCleaner):   \n    def __init__(self):\n        super().__init__()\n    def clean_data(self, data):\n        list_validated_records = []\n        list_failed_validation_records = []\n        list_cleaned_data = []\n        self.logger.info(\"Validating data\") \n        for row in data:\n            try:",
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "kind": 6,
+        "importPath": "src.config",
+        "description": "src.config",
+        "peekOfCode": "class Config:\n    API_URL: str = os.getenv(\"API_URL\", \"\")\n    API_COUNTRY: str = os.getenv(\"API_COUNTRY\", \"\")\n    API_LIMIT: int = int(os.getenv(\"API_LIMIT\", \"10\"))\n    API_MAX_RETRIES: int = int(os.getenv(\"API_MAX_RETRIES\", \"3\"))\n    API_TIMEOUT: int = int(os.getenv(\"API_TIMEOUT\", \"10\"))\n    OUTPUT_PATH: str = os.getenv(\"OUTPUT_PATH\", \"./data/cleaned/\")\n    LOG_LEVEL: str = os.getenv(\"LOG_LEVEL\", \"INFO\")\n    LOG_FILE: str = os.getenv(\"LOG_FILE\", \"logs/pipeline.log\")\n    LOG_DIR: str = os.getenv(\"LOG_DIR\", \"logs\")",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "kind": 5,
+        "importPath": "src.config",
+        "description": "src.config",
+        "peekOfCode": "config = Config()",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "kind": 2,
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "peekOfCode": "def setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler\n    console_handler = logging.StreamHandler()\n    console_handler.setFormatter(formatter)\n    # set manager for logging",
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_DIR",
+        "kind": 5,
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "peekOfCode": "LOG_DIR = Path(config.LOG_DIR)\nLOG_DIR.mkdir(exist_ok=True)\nLOG_FILE = LOG_DIR / config.LOG_FILE\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler",
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_FILE",
+        "kind": 5,
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "peekOfCode": "LOG_FILE = LOG_DIR / config.LOG_FILE\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler\n    console_handler = logging.StreamHandler()\n    console_handler.setFormatter(formatter)",
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "BasePipeline",
+        "kind": 6,
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "peekOfCode": "class BasePipeline(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def run_pipeline(self, extractor, cleaner, loader, url, output_path):\n        pass\nclass QAPipeline(BasePipeline):\n    def __init__(self):\n        super().__init__()\n    def run_pipeline(self, extractor, cleaner, loader, url, output_path):",
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "kind": 6,
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "peekOfCode": "class QAPipeline(BasePipeline):\n    def __init__(self):\n        super().__init__()\n    def run_pipeline(self, extractor, cleaner, loader, url, output_path):\n        self.logger.info(\"Starting QA Pipeline\")\n        extracted_data = extractor.extract(url)\n        cleaned_data = cleaner.clean_data(extracted_data)\n        loader.load(cleaned_data, output_path)\n        self.logger.info(\"QA Pipeline Finished\")",
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "tests.test_extractor",
+        "description": "tests.test_extractor",
+        "peekOfCode": "def main():\n    setup_logging()\n    extractor = QAExtractor()\n    cleaner = QACleaner()\n    loader = QALoader()\n    pipeline = QAPipeline()\n    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "tests.test_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    setup_logging()\n    extractor = QAExtractor()\n    cleaner = QACleaner()\n    loader = QALoader()\n    pipeline = QAPipeline()\n    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "main",
+        "documentation": {}
+    }
+]

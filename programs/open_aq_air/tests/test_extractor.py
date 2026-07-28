@@ -1,14 +1,19 @@
-from programs.open_aq_air.src.extract.qa_extractor import QAExtractor
-from programs.open_aq_air.src.config import config
-from programs.open_aq_air.src.logger import setup_logging
+from src.extract.qa_extractor import QAExtractor
+from src.logger import setup_logging
+from src.config import config
+from src.transform.cleaner import QACleaner
+from src.load.loader import QALoader
+from src.pipeline import QAPipeline
 
 
 def main():
 
-    extractor = QAExtractor()
     setup_logging()
-    for record in extractor.extract(config.API_URL):
-        print(len(record))
+    extractor = QAExtractor()
+    cleaner = QACleaner()
+    loader = QALoader()
+    pipeline = QAPipeline()
+    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)
 
 if __name__ == "__main__":
     main()
