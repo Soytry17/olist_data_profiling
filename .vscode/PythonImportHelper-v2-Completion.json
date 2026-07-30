@@ -1,0 +1,1411 @@
+[
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "field_validator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "before_sleep_log",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "stop_after_attempt",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "wait_exponential",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "stop_after_attempt",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "wait_exponential",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "before_sleep_log",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "retry",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "stop_after_attempt",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "wait_exponential",
+        "importPath": "tenacity",
+        "description": "tenacity",
+        "isExtraImport": true,
+        "detail": "tenacity",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "csv",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "csv",
+        "description": "csv",
+        "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "logger",
+        "description": "logger",
+        "isExtraImport": true,
+        "detail": "logger",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "importPath": "logger",
+        "description": "logger",
+        "isExtraImport": true,
+        "detail": "logger",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "logger",
+        "description": "logger",
+        "isExtraImport": true,
+        "detail": "logger",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "pipeline",
+        "description": "pipeline",
+        "isExtraImport": true,
+        "detail": "pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "pipeline",
+        "description": "pipeline",
+        "isExtraImport": true,
+        "detail": "pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "APIExtractor",
+        "importPath": "extract",
+        "description": "extract",
+        "isExtraImport": true,
+        "detail": "extract",
+        "documentation": {}
+    },
+    {
+        "label": "APIExtractor",
+        "importPath": "extract",
+        "description": "extract",
+        "isExtraImport": true,
+        "detail": "extract",
+        "documentation": {}
+    },
+    {
+        "label": "APIExtractor",
+        "importPath": "extract",
+        "description": "extract",
+        "isExtraImport": true,
+        "detail": "extract",
+        "documentation": {}
+    },
+    {
+        "label": "UserTransformer",
+        "importPath": "transform",
+        "description": "transform",
+        "isExtraImport": true,
+        "detail": "transform",
+        "documentation": {}
+    },
+    {
+        "label": "UserTransformer",
+        "importPath": "transform",
+        "description": "transform",
+        "isExtraImport": true,
+        "detail": "transform",
+        "documentation": {}
+    },
+    {
+        "label": "UserTransformer",
+        "importPath": "transform",
+        "description": "transform",
+        "isExtraImport": true,
+        "detail": "transform",
+        "documentation": {}
+    },
+    {
+        "label": "CSVLoader",
+        "importPath": "load",
+        "description": "load",
+        "isExtraImport": true,
+        "detail": "load",
+        "documentation": {}
+    },
+    {
+        "label": "CSVLoader",
+        "importPath": "load",
+        "description": "load",
+        "isExtraImport": true,
+        "detail": "load",
+        "documentation": {}
+    },
+    {
+        "label": "CSVLoader",
+        "importPath": "load",
+        "description": "load",
+        "isExtraImport": true,
+        "detail": "load",
+        "documentation": {}
+    },
+    {
+        "label": "get_users_url",
+        "importPath": "router",
+        "description": "router",
+        "isExtraImport": true,
+        "detail": "router",
+        "documentation": {}
+    },
+    {
+        "label": "get_users_url",
+        "importPath": "router",
+        "description": "router",
+        "isExtraImport": true,
+        "detail": "router",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "date",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "pydantic_core",
+        "description": "pydantic_core",
+        "isExtraImport": true,
+        "detail": "pydantic_core",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "model.users",
+        "description": "model.users",
+        "isExtraImport": true,
+        "detail": "model.users",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Location",
+        "importPath": "src.model.location",
+        "description": "src.model.location",
+        "isExtraImport": true,
+        "detail": "src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "asdict",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "src.config",
+        "description": "src.config",
+        "isExtraImport": true,
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "isExtraImport": true,
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "importPath": "src.extract.qa_extractor",
+        "description": "src.extract.qa_extractor",
+        "isExtraImport": true,
+        "detail": "src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "src.logger",
+        "description": "src.logger",
+        "isExtraImport": true,
+        "detail": "src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "isExtraImport": true,
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "importPath": "src.transform.cleaner",
+        "description": "src.transform.cleaner",
+        "isExtraImport": true,
+        "detail": "src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "isExtraImport": true,
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "importPath": "src.load.loader",
+        "description": "src.load.loader",
+        "isExtraImport": true,
+        "detail": "src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "importPath": "src.pipeline",
+        "description": "src.pipeline",
+        "isExtraImport": true,
+        "detail": "src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "fetch_api.logger",
+        "description": "fetch_api.logger",
+        "isExtraImport": true,
+        "detail": "fetch_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "programs.fetch_api.model.users",
+        "description": "programs.fetch_api.model.users",
+        "peekOfCode": "class User(BaseModel):\n    createdAt: str\n    name: str\n    avatar: str\n    phone: str\n    place_of_birth: str\n    dob: str\n    id: str",
+        "detail": "programs.fetch_api.model.users",
+        "documentation": {}
+    },
+    {
+        "label": "BaseExtractor",
+        "kind": 6,
+        "importPath": "programs.fetch_api.extract",
+        "description": "programs.fetch_api.extract",
+        "peekOfCode": "class BaseExtractor(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(f\"{self.__class__.__module__}.{self.__class__.__name__}\")\n    @abstractmethod\n    def extract(self):\n        pass\nclass APIExtractor(BaseExtractor):\n    def __init__(self, api_url):\n        super().__init__()\n        self.api_url = api_url",
+        "detail": "programs.fetch_api.extract",
+        "documentation": {}
+    },
+    {
+        "label": "APIExtractor",
+        "kind": 6,
+        "importPath": "programs.fetch_api.extract",
+        "description": "programs.fetch_api.extract",
+        "peekOfCode": "class APIExtractor(BaseExtractor):\n    def __init__(self, api_url):\n        super().__init__()\n        self.api_url = api_url\n    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=2, max=10), before_sleep=before_sleep_log(logger, logging.warning))\n    def extract(self) -> list[dict]:\n        try:\n            self.logger.info(f\"Starting data extraction from API: {self.api_url}\")\n            response = requests.get(self.api_url)\n            response.raise_for_status()  # Raise an exception for HTTP errors",
+        "detail": "programs.fetch_api.extract",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "programs.fetch_api.extract",
+        "description": "programs.fetch_api.extract",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass BaseExtractor(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(f\"{self.__class__.__module__}.{self.__class__.__name__}\")\n    @abstractmethod\n    def extract(self):\n        pass\nclass APIExtractor(BaseExtractor):\n    def __init__(self, api_url):\n        super().__init__()",
+        "detail": "programs.fetch_api.extract",
+        "documentation": {}
+    },
+    {
+        "label": "BaseLoader",
+        "kind": 6,
+        "importPath": "programs.fetch_api.load",
+        "description": "programs.fetch_api.load",
+        "peekOfCode": "class BaseLoader(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(f\"{self.__class__.__module__}.{self.__class__.__name__}\")\n    @abstractmethod\n    def load(self, data: list[dict], file_path: str):\n        pass\nclass CSVLoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data: list[dict], file_path: str):",
+        "detail": "programs.fetch_api.load",
+        "documentation": {}
+    },
+    {
+        "label": "CSVLoader",
+        "kind": 6,
+        "importPath": "programs.fetch_api.load",
+        "description": "programs.fetch_api.load",
+        "peekOfCode": "class CSVLoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data: list[dict], file_path: str):\n        try:\n            with open(file_path, 'w',newline='', encoding='utf-8') as f:\n                writer = csv.DictWriter(f, fieldnames=data[0].keys())\n                writer.writeheader()\n                writer.writerows(data)\n            self.logger.info(f\"Successfully loaded {len(data)} records into CSV file: {file_path}\")",
+        "detail": "programs.fetch_api.load",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "kind": 2,
+        "importPath": "programs.fetch_api.logger",
+        "description": "programs.fetch_api.logger",
+        "peekOfCode": "def setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler\n    console_handler = logging.StreamHandler()\n    console_handler.setFormatter(formatter)\n    # set manager for logging",
+        "detail": "programs.fetch_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "programs.fetch_api.logger",
+        "description": "programs.fetch_api.logger",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent\nLOG_DIR = BASE_DIR / \"logs\"\nLOG_DIR.mkdir(exist_ok=True)\nLOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)",
+        "detail": "programs.fetch_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_DIR",
+        "kind": 5,
+        "importPath": "programs.fetch_api.logger",
+        "description": "programs.fetch_api.logger",
+        "peekOfCode": "LOG_DIR = BASE_DIR / \"logs\"\nLOG_DIR.mkdir(exist_ok=True)\nLOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler",
+        "detail": "programs.fetch_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_FILE",
+        "kind": 5,
+        "importPath": "programs.fetch_api.logger",
+        "description": "programs.fetch_api.logger",
+        "peekOfCode": "LOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler\n    console_handler = logging.StreamHandler()\n    console_handler.setFormatter(formatter)",
+        "detail": "programs.fetch_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.fetch_api.main",
+        "description": "programs.fetch_api.main",
+        "peekOfCode": "def main():\n    setup_logging()\n    try:\n        pipeline = Pipeline(\n            api_extractor=APIExtractor(get_users_url()),\n            transformer=UserTransformer(),\n            loader=CSVLoader(),\n        )\n        pipeline.run_pipeline()\n    except Exception:",
+        "detail": "programs.fetch_api.main",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "kind": 6,
+        "importPath": "programs.fetch_api.pipeline",
+        "description": "programs.fetch_api.pipeline",
+        "peekOfCode": "class Pipeline:\n    def __init__(self, api_extractor: APIExtractor, transformer: UserTransformer, loader: CSVLoader):\n        self.api_extractor = api_extractor\n        self.transformer = transformer\n        self.loader = loader\n        self.logger =  logging.getLogger(f\"{self.__class__.__name__}.{self.__class__.__module__}\")\n    def run_pipeline(self):\n        try:\n            self.logger.info(\"Starting the ETL pipeline...\")\n            raw_data = self.api_extractor.extract()",
+        "detail": "programs.fetch_api.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "get_users_url",
+        "kind": 2,
+        "importPath": "programs.fetch_api.router",
+        "description": "programs.fetch_api.router",
+        "peekOfCode": "def get_users_url():\n    return f\"{BEST_API_URL}users\"",
+        "detail": "programs.fetch_api.router",
+        "documentation": {}
+    },
+    {
+        "label": "BEST_API_URL",
+        "kind": 5,
+        "importPath": "programs.fetch_api.router",
+        "description": "programs.fetch_api.router",
+        "peekOfCode": "BEST_API_URL = os.getenv(\"BEST_API_URL\")\n# users\ndef get_users_url():\n    return f\"{BEST_API_URL}users\"",
+        "detail": "programs.fetch_api.router",
+        "documentation": {}
+    },
+    {
+        "label": "api_extractor",
+        "kind": 5,
+        "importPath": "programs.fetch_api.testing",
+        "description": "programs.fetch_api.testing",
+        "peekOfCode": "api_extractor = APIExtractor(get_users_url())\napi_extractor.extract()\ntransform = UserTransformer(api_extractor.extract())\nvalidate = transform.validate()\ntransformed_data = transform.transform()\nloader = CSVLoader(transformed_data, \"programs/fetch_api/datas/cleaned/users_ready.csv\")\nloader.load()\nfrom pipeline import Pipeline\npipeline = Pipeline(\n    api_extractor=api_extractor,",
+        "detail": "programs.fetch_api.testing",
+        "documentation": {}
+    },
+    {
+        "label": "transform",
+        "kind": 5,
+        "importPath": "programs.fetch_api.testing",
+        "description": "programs.fetch_api.testing",
+        "peekOfCode": "transform = UserTransformer(api_extractor.extract())\nvalidate = transform.validate()\ntransformed_data = transform.transform()\nloader = CSVLoader(transformed_data, \"programs/fetch_api/datas/cleaned/users_ready.csv\")\nloader.load()\nfrom pipeline import Pipeline\npipeline = Pipeline(\n    api_extractor=api_extractor,\n    transformer=transform,\n    loader=loader)",
+        "detail": "programs.fetch_api.testing",
+        "documentation": {}
+    },
+    {
+        "label": "validate",
+        "kind": 5,
+        "importPath": "programs.fetch_api.testing",
+        "description": "programs.fetch_api.testing",
+        "peekOfCode": "validate = transform.validate()\ntransformed_data = transform.transform()\nloader = CSVLoader(transformed_data, \"programs/fetch_api/datas/cleaned/users_ready.csv\")\nloader.load()\nfrom pipeline import Pipeline\npipeline = Pipeline(\n    api_extractor=api_extractor,\n    transformer=transform,\n    loader=loader)\npipeline.run_pipeline()",
+        "detail": "programs.fetch_api.testing",
+        "documentation": {}
+    },
+    {
+        "label": "transformed_data",
+        "kind": 5,
+        "importPath": "programs.fetch_api.testing",
+        "description": "programs.fetch_api.testing",
+        "peekOfCode": "transformed_data = transform.transform()\nloader = CSVLoader(transformed_data, \"programs/fetch_api/datas/cleaned/users_ready.csv\")\nloader.load()\nfrom pipeline import Pipeline\npipeline = Pipeline(\n    api_extractor=api_extractor,\n    transformer=transform,\n    loader=loader)\npipeline.run_pipeline()",
+        "detail": "programs.fetch_api.testing",
+        "documentation": {}
+    },
+    {
+        "label": "loader",
+        "kind": 5,
+        "importPath": "programs.fetch_api.testing",
+        "description": "programs.fetch_api.testing",
+        "peekOfCode": "loader = CSVLoader(transformed_data, \"programs/fetch_api/datas/cleaned/users_ready.csv\")\nloader.load()\nfrom pipeline import Pipeline\npipeline = Pipeline(\n    api_extractor=api_extractor,\n    transformer=transform,\n    loader=loader)\npipeline.run_pipeline()",
+        "detail": "programs.fetch_api.testing",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "kind": 5,
+        "importPath": "programs.fetch_api.testing",
+        "description": "programs.fetch_api.testing",
+        "peekOfCode": "pipeline = Pipeline(\n    api_extractor=api_extractor,\n    transformer=transform,\n    loader=loader)\npipeline.run_pipeline()",
+        "detail": "programs.fetch_api.testing",
+        "documentation": {}
+    },
+    {
+        "label": "BaseTransformer",
+        "kind": 6,
+        "importPath": "programs.fetch_api.transform",
+        "description": "programs.fetch_api.transform",
+        "peekOfCode": "class BaseTransformer(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(f\"{self.__module__}.{self.__class__.__name__}\")\n    @abstractmethod\n    def transform(self, data: list[dict]) -> list[dict]:\n        pass\n    @abstractmethod\n    def validate(self, data: list[dict]) -> bool:\n        pass\nclass UserTransformer(BaseTransformer):",
+        "detail": "programs.fetch_api.transform",
+        "documentation": {}
+    },
+    {
+        "label": "UserTransformer",
+        "kind": 6,
+        "importPath": "programs.fetch_api.transform",
+        "description": "programs.fetch_api.transform",
+        "peekOfCode": "class UserTransformer(BaseTransformer):\n    def __init__(self):\n        super().__init__()\n    def validate(self, data: list[dict]) -> list[dict]:\n        # check null values in the data\n        valid_data = []\n        check_null_pass = []\n        check_null_fail = []\n        self.logger.info(f\"Check null values in {len(data)} records...\")\n        for record in data:",
+        "detail": "programs.fetch_api.transform",
+        "documentation": {}
+    },
+    {
+        "label": "BaseExtractor",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.extract.qa_extractor",
+        "description": "programs.open_aq_air.src.extract.qa_extractor",
+        "peekOfCode": "class BaseExtractor(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def extract(self, url):\n        pass\nclass QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    @retry(stop=stop_after_attempt  (config.API_MAX_RETRIES), wait=wait_exponential(multiplier=1, min=1, max=10), before_sleep=before_sleep_log(logging.getLogger(__name__), logging.WARNING))",
+        "detail": "programs.open_aq_air.src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "QAExtractor",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.extract.qa_extractor",
+        "description": "programs.open_aq_air.src.extract.qa_extractor",
+        "peekOfCode": "class QAExtractor(BaseExtractor):\n    def __init__(self):\n        super().__init__()\n    @retry(stop=stop_after_attempt  (config.API_MAX_RETRIES), wait=wait_exponential(multiplier=1, min=1, max=10), before_sleep=before_sleep_log(logging.getLogger(__name__), logging.WARNING))\n    def fetch_data(self, url, page):\n        headers = {\n            \"X-API-Key\": config.API_KEY \n        }\n        params = {\n            \"page\": page,",
+        "detail": "programs.open_aq_air.src.extract.qa_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "BaseLoader",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.load.loader",
+        "description": "programs.open_aq_air.src.load.loader",
+        "peekOfCode": "class BaseLoader(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def load(self, data, file_path):\n        pass\nclass QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):",
+        "detail": "programs.open_aq_air.src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "QALoader",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.load.loader",
+        "description": "programs.open_aq_air.src.load.loader",
+        "peekOfCode": "class QALoader(BaseLoader):\n    def __init__(self):\n        super().__init__()\n    def load(self, data, file_path):\n        self.logger.info(f\"Starting Loading Data to File\")\n        file_path = Path(file_path)\n        file_path.parent.mkdir(parents=True, exist_ok=True)\n        flatted_data = []\n        if data:\n            for row in data:",
+        "detail": "programs.open_aq_air.src.load.loader",
+        "documentation": {}
+    },
+    {
+        "label": "Country",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.model.location",
+        "description": "programs.open_aq_air.src.model.location",
+        "peekOfCode": "class Country(BaseModel):\n    code: str\n    name: str\nclass Coordinates(BaseModel):\n    latitude: float\n    longitude: float\nclass Location(BaseModel):\n    id: int\n    name: str\n    country: Country",
+        "detail": "programs.open_aq_air.src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "Coordinates",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.model.location",
+        "description": "programs.open_aq_air.src.model.location",
+        "peekOfCode": "class Coordinates(BaseModel):\n    latitude: float\n    longitude: float\nclass Location(BaseModel):\n    id: int\n    name: str\n    country: Country\n    coordinates: Optional[Coordinates] = None\n    timezone: Optional[str] = None\n    isMobile: Optional[bool] = None",
+        "detail": "programs.open_aq_air.src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "Location",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.model.location",
+        "description": "programs.open_aq_air.src.model.location",
+        "peekOfCode": "class Location(BaseModel):\n    id: int\n    name: str\n    country: Country\n    coordinates: Optional[Coordinates] = None\n    timezone: Optional[str] = None\n    isMobile: Optional[bool] = None\n    isMonitor: Optional[bool] = None\n    @field_validator(\"name\")\n    def validate_name(cls, value):",
+        "detail": "programs.open_aq_air.src.model.location",
+        "documentation": {}
+    },
+    {
+        "label": "BaseCleaner",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.transform.cleaner",
+        "description": "programs.open_aq_air.src.transform.cleaner",
+        "peekOfCode": "class BaseCleaner(ABC):\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n    @abstractmethod\n    def clean_data(self, data):\n        pass\nclass QACleaner(BaseCleaner):   \n    def __init__(self):\n        super().__init__()\n    def clean_data(self, data):",
+        "detail": "programs.open_aq_air.src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "QACleaner",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.transform.cleaner",
+        "description": "programs.open_aq_air.src.transform.cleaner",
+        "peekOfCode": "class QACleaner(BaseCleaner):   \n    def __init__(self):\n        super().__init__()\n    def clean_data(self, data):\n        list_validated_records = []\n        list_failed_validation_records = []\n        list_cleaned_data = []\n        self.logger.info(\"Validating data\") \n        for row in data:\n            try:",
+        "detail": "programs.open_aq_air.src.transform.cleaner",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.config",
+        "description": "programs.open_aq_air.src.config",
+        "peekOfCode": "class Config:\n    API_URL: str = os.getenv(\"API_URL\", \"\")\n    API_COUNTRY: str = os.getenv(\"API_COUNTRY\", \"\")\n    API_LIMIT: int = int(os.getenv(\"API_LIMIT\", \"10\"))\n    API_MAX_RETRIES: int = int(os.getenv(\"API_MAX_RETRIES\", \"3\"))\n    API_TIMEOUT: int = int(os.getenv(\"API_TIMEOUT\", \"10\"))\n    OUTPUT_PATH: str = os.getenv(\"OUTPUT_PATH\", \"./data/cleaned/\")\n    LOG_LEVEL: str = os.getenv(\"LOG_LEVEL\", \"INFO\")\n    LOG_FILE: str = os.getenv(\"LOG_FILE\", \"logs/pipeline.log\")\n    LOG_DIR: str = os.getenv(\"LOG_DIR\", \"logs\")",
+        "detail": "programs.open_aq_air.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "kind": 5,
+        "importPath": "programs.open_aq_air.src.config",
+        "description": "programs.open_aq_air.src.config",
+        "peekOfCode": "config = Config()",
+        "detail": "programs.open_aq_air.src.config",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "kind": 2,
+        "importPath": "programs.open_aq_air.src.logger",
+        "description": "programs.open_aq_air.src.logger",
+        "peekOfCode": "def setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler\n    console_handler = logging.StreamHandler()\n    console_handler.setFormatter(formatter)\n    # set manager for logging",
+        "detail": "programs.open_aq_air.src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_DIR",
+        "kind": 5,
+        "importPath": "programs.open_aq_air.src.logger",
+        "description": "programs.open_aq_air.src.logger",
+        "peekOfCode": "LOG_DIR = Path(config.LOG_DIR)\nLOG_DIR.mkdir(exist_ok=True)\nLOG_FILE = LOG_DIR / config.LOG_FILE\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler",
+        "detail": "programs.open_aq_air.src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_FILE",
+        "kind": 5,
+        "importPath": "programs.open_aq_air.src.logger",
+        "description": "programs.open_aq_air.src.logger",
+        "peekOfCode": "LOG_FILE = LOG_DIR / config.LOG_FILE\ndef setup_logging():\n    # formatter message\n    formatter = logging.Formatter(\"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file handler\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    file_handler.setFormatter(formatter)\n    # define console handler\n    console_handler = logging.StreamHandler()\n    console_handler.setFormatter(formatter)",
+        "detail": "programs.open_aq_air.src.logger",
+        "documentation": {}
+    },
+    {
+        "label": "QAPipeline",
+        "kind": 6,
+        "importPath": "programs.open_aq_air.src.pipeline",
+        "description": "programs.open_aq_air.src.pipeline",
+        "peekOfCode": "class QAPipeline():\n    def __init__(self, extractor, cleaner, loader):\n        self.extractor = extractor\n        self.cleaner = cleaner\n        self.loader = loader\n        self.logger = logging.getLogger(__name__)\n    def run_pipeline(self,url, output_path):\n        self.logger.info(\"Starting QA Pipeline\")\n        data = list(self.extractor.extract(url))\n        cleaned_data = self.cleaner.clean_data(data)",
+        "detail": "programs.open_aq_air.src.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.open_aq_air.tests.test_extractor",
+        "description": "programs.open_aq_air.tests.test_extractor",
+        "peekOfCode": "def main():\n    setup_logging()\n    extractor = QAExtractor()\n    cleaner = QACleaner()\n    loader = QALoader()\n    pipeline = QAPipeline()\n    pipeline.run_pipeline(extractor, cleaner, loader, config.API_URL, config.OUTPUT_PATH)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "programs.open_aq_air.tests.test_extractor",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.open_aq_air.main",
+        "description": "programs.open_aq_air.main",
+        "peekOfCode": "def main():\n    setup_logging()\n    pipeline = QAPipeline(\n        extractor=QAExtractor(),\n        cleaner=QACleaner(),\n        loader=QALoader()\n    )\n    pipeline.run_pipeline(\n        config.API_URL,\n        config.OUTPUT_PATH",
+        "detail": "programs.open_aq_air.main",
+        "documentation": {}
+    },
+    {
+        "label": "list:int",
+        "kind": 5,
+        "importPath": "programs.01_comprehension",
+        "description": "programs.01_comprehension",
+        "peekOfCode": "list:int = [1, 2, 3, 4, 5]\nprint(\"============= List of Int =============\")\nprint(list)\n#  with loop \nlist_A: int = [ x for x in range(1,10)]\n#                          range(10) mean start from 1 to 9\nprint(\"============= List A =============\")\nprint(list_A)\nlist_B: int = [x**2 for x in range(1,10)]\n#              x**2 mean power of 2 =? 2**2 = 4, 3**2 = 9 ... n**2 = n*n",
+        "detail": "programs.01_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "set_A",
+        "kind": 5,
+        "importPath": "programs.01_comprehension",
+        "description": "programs.01_comprehension",
+        "peekOfCode": "set_A = { x*x for x in range(1,10)}\nprint(\"============= Set A =============\")\nprint(set_A)\n#  task convert to Write a list comprehension that converts all of them to Fahrenheit.\n# (Formula: F = C * 9/5 + 32)\ntemps = [0, 20, 37, 100]\ntemps_F = [ ((temp * 9/5)+ 32) for temp in temps]\nprint(\"============= Temps in Fahrenheit =============\")\nprint(temps_F)",
+        "detail": "programs.01_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "temps",
+        "kind": 5,
+        "importPath": "programs.01_comprehension",
+        "description": "programs.01_comprehension",
+        "peekOfCode": "temps = [0, 20, 37, 100]\ntemps_F = [ ((temp * 9/5)+ 32) for temp in temps]\nprint(\"============= Temps in Fahrenheit =============\")\nprint(temps_F)",
+        "detail": "programs.01_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "temps_F",
+        "kind": 5,
+        "importPath": "programs.01_comprehension",
+        "description": "programs.01_comprehension",
+        "peekOfCode": "temps_F = [ ((temp * 9/5)+ 32) for temp in temps]\nprint(\"============= Temps in Fahrenheit =============\")\nprint(temps_F)",
+        "detail": "programs.01_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "decorator",
+        "kind": 2,
+        "importPath": "programs.01_decorator",
+        "description": "programs.01_decorator",
+        "peekOfCode": "def decorator(func):\n    def wrapper():\n        print(\"Before the function is called.\")\n        func()\n        print(\"After the function is called.\")\n    return wrapper\n@decorator\ndef row():\n    print(\"This is the row function.\")\nprint(\"============= Decorator =============\")",
+        "detail": "programs.01_decorator",
+        "documentation": {}
+    },
+    {
+        "label": "row",
+        "kind": 2,
+        "importPath": "programs.01_decorator",
+        "description": "programs.01_decorator",
+        "peekOfCode": "def row():\n    print(\"This is the row function.\")\nprint(\"============= Decorator =============\")\nrow()\n# make sth uppercase\ndef shout(func:str):\n    def wrapper(*args, **kwargs) -> str:\n        return func(*args, **kwargs).upper()\n    return wrapper\n@shout",
+        "detail": "programs.01_decorator",
+        "documentation": {}
+    },
+    {
+        "label": "shout",
+        "kind": 2,
+        "importPath": "programs.01_decorator",
+        "description": "programs.01_decorator",
+        "peekOfCode": "def shout(func:str):\n    def wrapper(*args, **kwargs) -> str:\n        return func(*args, **kwargs).upper()\n    return wrapper\n@shout\ndef greet(name: str):\n    return f\"Hello, {name}!\"\nprint(\"============= Shout Decorator =============\")\nprint(greet(\"SoyTry\"))",
+        "detail": "programs.01_decorator",
+        "documentation": {}
+    },
+    {
+        "label": "greet",
+        "kind": 2,
+        "importPath": "programs.01_decorator",
+        "description": "programs.01_decorator",
+        "peekOfCode": "def greet(name: str):\n    return f\"Hello, {name}!\"\nprint(\"============= Shout Decorator =============\")\nprint(greet(\"SoyTry\"))",
+        "detail": "programs.01_decorator",
+        "documentation": {}
+    },
+    {
+        "label": "my_gen",
+        "kind": 2,
+        "importPath": "programs.01_generator",
+        "description": "programs.01_generator",
+        "peekOfCode": "def my_gen(total:int):\n    for i in range(1, total + 1):\n        yield i\nlist_A:int = [ x**2 for x in range(1,101)]\nmy_generator = my_gen(len(list_A))\nprint (\"============= Generator =============\")\nfor i in range(len(list_A)):\n    gen:int = next(my_generator)\n    if gen != 10:\n        print(f\"number {gen} is generated.\")",
+        "detail": "programs.01_generator",
+        "documentation": {}
+    },
+    {
+        "label": "run_data",
+        "kind": 2,
+        "importPath": "programs.01_generator",
+        "description": "programs.01_generator",
+        "peekOfCode": "def run_data(stop_row:int):\n    print (\"============= Generator =============\")\n    for i in range(len(list_A)):\n        gen:int = next(my_generator)\n        if gen != stop_row:\n            print(f\"number {gen} is generated.\")\n            print(f\"Value of list_A at index {gen-1} is {list_A[gen-1]}.\")\n        else:\n            print(f\"Generator reached {gen}, stopping iteration.\")\n            break",
+        "detail": "programs.01_generator",
+        "documentation": {}
+    },
+    {
+        "label": "count_up",
+        "kind": 2,
+        "importPath": "programs.01_generator",
+        "description": "programs.01_generator",
+        "peekOfCode": "def count_up(limit:int):\n    for i in range(1, limit + 1):\n        yield i\n# Example usage:\nprint(\"============= Count Up Generator =============\")\nfor num in count_up(5):\n    print(num)",
+        "detail": "programs.01_generator",
+        "documentation": {}
+    },
+    {
+        "label": "list_A:int",
+        "kind": 5,
+        "importPath": "programs.01_generator",
+        "description": "programs.01_generator",
+        "peekOfCode": "list_A:int = [ x**2 for x in range(1,101)]\nmy_generator = my_gen(len(list_A))\nprint (\"============= Generator =============\")\nfor i in range(len(list_A)):\n    gen:int = next(my_generator)\n    if gen != 10:\n        print(f\"number {gen} is generated.\")\n        print(f\"Value of list_A at index {gen-1} is {list_A[gen-1]}.\")\n    else:\n        print(f\"Generator reached {gen}, stopping iteration.\")",
+        "detail": "programs.01_generator",
+        "documentation": {}
+    },
+    {
+        "label": "my_generator",
+        "kind": 5,
+        "importPath": "programs.01_generator",
+        "description": "programs.01_generator",
+        "peekOfCode": "my_generator = my_gen(len(list_A))\nprint (\"============= Generator =============\")\nfor i in range(len(list_A)):\n    gen:int = next(my_generator)\n    if gen != 10:\n        print(f\"number {gen} is generated.\")\n        print(f\"Value of list_A at index {gen-1} is {list_A[gen-1]}.\")\n    else:\n        print(f\"Generator reached {gen}, stopping iteration.\")\n        break",
+        "detail": "programs.01_generator",
+        "documentation": {}
+    },
+    {
+        "label": "Transaction",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class Transaction:\n    id: int\n    customer_name: str\n    amount: float\n    transaction_type: str\n    city: str\n    def to_csv_row(self):\n        return [\n            self.id,\n            self.customer_name,",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "BaseExtracter",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class BaseExtracter(ABC):\n    def __init__(self, file_path: str):\n        if not file_path.endswith('.csv'):\n            raise ValueError(\"File must be a CSV file.\")\n        self.file_path = file_path\n    @abstractmethod\n    def extract(self):\n        pass\nclass CSVExtracter(BaseExtracter):\n    logger = logging.getLogger(__name__)",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "CSVExtracter",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class CSVExtracter(BaseExtracter):\n    logger = logging.getLogger(__name__)\n    def extract (self):\n        self.logger.info(\"Starting extraction...\")\n        try:\n            with open(self.file_path, 'r', encoding='utf-8') as file:\n                reader = csv.reader(file)\n                next(reader) \n                for row in reader:\n                    self.logger.debug(f\"Extracting row: transaction_id={row[0]}\")",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "BaseCleaner",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class BaseCleaner(ABC):\n    def __init__(self, rows):\n        self.rows = rows\n    @abstractmethod\n    def clean(self):\n        pass\nclass CSVCleaner(BaseCleaner):\n    logger = logging.getLogger(__name__)\n    def is_valid_row(self, row: list[str]) -> bool:\n        return len(row) == 5;",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "CSVCleaner",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class CSVCleaner(BaseCleaner):\n    logger = logging.getLogger(__name__)\n    def is_valid_row(self, row: list[str]) -> bool:\n        return len(row) == 5;\n    def clean(self):\n        self.logger.info(\"Starting cleaning...\")\n        try:\n            for row in self.rows:\n                self.logger.debug(f\"Cleaning row: {row[0]}\")\n                if not self.is_valid_row(row):",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "BaseLoader",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class BaseLoader(ABC):\n    def __init__(self, rows):\n        self.rows = rows\n    @abstractmethod\n    def save(self, output_file: str):\n        pass\nclass CSVLoader(BaseLoader):\n    logger = logging.getLogger(__name__)\n    def save(self, output_file: str):\n        self.logger.info(\"Starting saving...\")",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "CSVLoader",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class CSVLoader(BaseLoader):\n    logger = logging.getLogger(__name__)\n    def save(self, output_file: str):\n        self.logger.info(\"Starting saving...\")\n        try:\n            with open(output_file, 'w', newline='', encoding='utf-8') as file:\n                csv_writer = csv.writer(file)\n                csv_writer.writerow([\n                    \"id\",\n                    \"customer_name\",",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "kind": 6,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "class Pipeline:\n    logger = logging.getLogger(__name__)\n    def __init__(\n        self,\n        extracter: BaseExtracter,\n        cleaner_cls: type[BaseCleaner],\n        loader_cls: type[BaseLoader],\n    ):\n        self.extracter = extracter\n        self.cleaner_cls = cleaner_cls",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "setup_loggin",
+        "kind": 2,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "def setup_loggin():\n    #  formatter massage\n    formattter = logging.Formatter( \"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    # Aplly format\n    file_handler.setFormatter(formattter)\n    #  console handler\n    console_handler = logging.StreamHandler()\n    # apply format",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "def main():\n    setup_loggin()\n    dataset_path: str = \"./programs/datasets/raw/transactions.csv\"\n    cleaned_path: str = \"./programs/datasets/cleaned/transactions_cleaned.csv\"\n    pipeline = Pipeline(\n        extracter=CSVExtracter(dataset_path),\n        cleaner_cls=CSVCleaner,\n        loader_cls=CSVLoader,\n    )\n    pipeline.run(cleaned_path)",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_DIR",
+        "kind": 5,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "LOG_DIR = Path(\"logs\")\nLOG_DIR.mkdir(exist_ok=True)\nLOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_loggin():\n    #  formatter massage\n    formattter = logging.Formatter( \"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    # Aplly format\n    file_handler.setFormatter(formattter)",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_FILE",
+        "kind": 5,
+        "importPath": "programs.02_oop-python",
+        "description": "programs.02_oop-python",
+        "peekOfCode": "LOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_loggin():\n    #  formatter massage\n    formattter = logging.Formatter( \"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    # Aplly format\n    file_handler.setFormatter(formattter)\n    #  console handler\n    console_handler = logging.StreamHandler()",
+        "detail": "programs.02_oop-python",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_users",
+        "kind": 2,
+        "importPath": "programs.03_fetch_api",
+        "description": "programs.03_fetch_api",
+        "peekOfCode": "def fetch_users(url:str):\n    max_retries = 3\n    for attempt in range(1, max_retries + 1):\n        try:\n            logger.info(f\"Attempt {attempt} to fetch users from APIs\")\n            response = requests.get(url)\n            if response.status_code == 200:\n                users = response.json()\n                logger.info(f\"Successfully fetched {len(users)} users.\")\n                return users",
+        "detail": "programs.03_fetch_api",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_employees",
+        "kind": 2,
+        "importPath": "programs.03_fetch_api",
+        "description": "programs.03_fetch_api",
+        "peekOfCode": "def fetch_employees(url:str):\n    try:\n        response = requests.get(url)\n        if response.status_code == 200:\n            users = response.json()\n            logger.info(f\"Successfully fetched {len(users)} users.\")\n            return users\n        else:\n            logger.error(f\"Failed to fetch users. Status code: {response.status_code}\")\n            raise requests.exceptions.RequestException(f\"Failed to fetch users. Status code: {response.status_code}\")",
+        "detail": "programs.03_fetch_api",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.03_fetch_api",
+        "description": "programs.03_fetch_api",
+        "peekOfCode": "def main():\n    fetch_users(url)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "programs.03_fetch_api",
+        "documentation": {}
+    },
+    {
+        "label": "url",
+        "kind": 5,
+        "importPath": "programs.03_fetch_api",
+        "description": "programs.03_fetch_api",
+        "peekOfCode": "url = \"https://6a5f344898d9f02aed7a4a22.mockapi.io/api/v1/users\"\nresponse = requests.get(url)\nprint(response.status_code)\nprint(response.text)\nlogger = logging.getLogger(__name__)\ndef fetch_users(url:str):\n    max_retries = 3\n    for attempt in range(1, max_retries + 1):\n        try:\n            logger.info(f\"Attempt {attempt} to fetch users from APIs\")",
+        "detail": "programs.03_fetch_api",
+        "documentation": {}
+    },
+    {
+        "label": "response",
+        "kind": 5,
+        "importPath": "programs.03_fetch_api",
+        "description": "programs.03_fetch_api",
+        "peekOfCode": "response = requests.get(url)\nprint(response.status_code)\nprint(response.text)\nlogger = logging.getLogger(__name__)\ndef fetch_users(url:str):\n    max_retries = 3\n    for attempt in range(1, max_retries + 1):\n        try:\n            logger.info(f\"Attempt {attempt} to fetch users from APIs\")\n            response = requests.get(url)",
+        "detail": "programs.03_fetch_api",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "programs.03_fetch_api",
+        "description": "programs.03_fetch_api",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef fetch_users(url:str):\n    max_retries = 3\n    for attempt in range(1, max_retries + 1):\n        try:\n            logger.info(f\"Attempt {attempt} to fetch users from APIs\")\n            response = requests.get(url)\n            if response.status_code == 200:\n                users = response.json()\n                logger.info(f\"Successfully fetched {len(users)} users.\")",
+        "detail": "programs.03_fetch_api",
+        "documentation": {}
+    },
+    {
+        "label": "Extractor",
+        "kind": 6,
+        "importPath": "programs.04_file_handling",
+        "description": "programs.04_file_handling",
+        "peekOfCode": "class Extractor:\n    def __init__(self):\n        self.logger = logging.getLogger(__name__)\n        self.raw_data = []\n        self.keyfields = []\n    def extract_csv(self, file_path):\n        try:\n            self.logger.info(f\"Extracting data from CSV file: {file_path}\")\n            with open(file_path, mode='r', encoding='utf-8') as file:\n                reader = csv.DictReader(file)",
+        "detail": "programs.04_file_handling",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.04_file_handling",
+        "description": "programs.04_file_handling",
+        "peekOfCode": "def main():\n    file_path = 'programs/datasets/raw/patients.csv'  # Update with your CSV file path\n    json_path = 'programs/datasets/raw/patients.json'  # Update with your JSON file path\n    jsonL_path = 'programs/datasets/raw/patients.jsonl'  # Update with your JSONL file path\n    extractor = Extractor()\n    raw = []\n    csv_data =  extractor.extract_csv(file_path)\n    json_data =  extractor.extract_json(json_path)\n    josnL_data = extractor.extract_jsonL(jsonL_path)\n    raw.extend(csv_data)",
+        "detail": "programs.04_file_handling",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_users",
+        "kind": 2,
+        "importPath": "programs.05_api_handling",
+        "description": "programs.05_api_handling",
+        "peekOfCode": "def fetch_users(base: str):\n    logger = logging.getLogger(__name__)\n    page = 1\n    while True:\n        logger.info(f\"Fetching page {page} of users from API\")\n        url = f\"{base}/posts?_page={page}&_limit=10\"\n        # url = f\"https://httpbin.org/status/429\"\n        # url = f\"https://httpbin.org/status/500\"\n        # url = f\"https://httpbin.org/status/404\"\n        try:",
+        "detail": "programs.05_api_handling",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.05_api_handling",
+        "description": "programs.05_api_handling",
+        "peekOfCode": "def main():\n    setup_logging()\n    logger = logging.getLogger(__name__)\n    logger.info(\"Starting the user fetching process.\")\n    data = []\n    for users in fetch_users(URL):\n        data.extend(users)  # Collect all fetched users into a single list\n        logger.info(f\"Total users fetched so far: {len(data)}\")\n    logger.info(f\"Finished fetching users. Total users fetched: {len(data)}\")\nif __name__ == \"__main__\":",
+        "detail": "programs.05_api_handling",
+        "documentation": {}
+    },
+    {
+        "label": "setup_loggin",
+        "kind": 2,
+        "importPath": "programs.999_Logger",
+        "description": "programs.999_Logger",
+        "peekOfCode": "def setup_loggin():\n    #  formatter massage\n    formattter = logging.Formatter( \"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    # Aplly format\n    file_handler.setFormatter(formattter)\n    #  console handler\n    console_handler = logging.StreamHandler()\n    # apply format",
+        "detail": "programs.999_Logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_DIR",
+        "kind": 5,
+        "importPath": "programs.999_Logger",
+        "description": "programs.999_Logger",
+        "peekOfCode": "LOG_DIR = Path(\"logs\")\nLOG_DIR.mkdir(exist_ok=True)\nLOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_loggin():\n    #  formatter massage\n    formattter = logging.Formatter( \"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    # Aplly format\n    file_handler.setFormatter(formattter)",
+        "detail": "programs.999_Logger",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_FILE",
+        "kind": 5,
+        "importPath": "programs.999_Logger",
+        "description": "programs.999_Logger",
+        "peekOfCode": "LOG_FILE = LOG_DIR / \"etl.log\"\ndef setup_loggin():\n    #  formatter massage\n    formattter = logging.Formatter( \"%(asctime)s | %(levelname)-8s | %(name)s | %(message)s\")\n    # define file\n    file_handler = logging.FileHandler(LOG_FILE, encoding='utf-8')\n    # Aplly format\n    file_handler.setFormatter(formattter)\n    #  console handler\n    console_handler = logging.StreamHandler()",
+        "detail": "programs.999_Logger",
+        "documentation": {}
+    },
+    {
+        "label": "load_csv",
+        "kind": 2,
+        "importPath": "programs.99_mini_project_comprehension",
+        "description": "programs.99_mini_project_comprehension",
+        "peekOfCode": "def load_csv(file_path: str):\n    total_row = 0\n    with open(file_path, 'r', encoding='utf-8') as file:\n        csv_reader = csv.reader(file)\n        header = next(csv_reader)  # Skip the header row\n        yield header  # Yield the header row\n        for  row in csv_reader:\n            total_row += 1    \n            yield row\ndef clean_data(rows):",
+        "detail": "programs.99_mini_project_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "clean_data",
+        "kind": 2,
+        "importPath": "programs.99_mini_project_comprehension",
+        "description": "programs.99_mini_project_comprehension",
+        "peekOfCode": "def clean_data(rows):\n    for row in rows:\n        yield clean_row(row)\ndef clean_row(row: list):\n    row = [item.strip() for item in row]\n    row = [ \"Empty\" if item == '' else item for item in row]\n    if row[2] is not None:\n        row[2] = row[2].upper()\n    return row\ndef save_cleaned_data(rows, output_file: str):",
+        "detail": "programs.99_mini_project_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "clean_row",
+        "kind": 2,
+        "importPath": "programs.99_mini_project_comprehension",
+        "description": "programs.99_mini_project_comprehension",
+        "peekOfCode": "def clean_row(row: list):\n    row = [item.strip() for item in row]\n    row = [ \"Empty\" if item == '' else item for item in row]\n    if row[2] is not None:\n        row[2] = row[2].upper()\n    return row\ndef save_cleaned_data(rows, output_file: str):\n    with open(output_file, 'w', newline='', encoding='utf-8') as file:\n        csv_writer = csv.writer(file)\n        for row in rows:",
+        "detail": "programs.99_mini_project_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "save_cleaned_data",
+        "kind": 2,
+        "importPath": "programs.99_mini_project_comprehension",
+        "description": "programs.99_mini_project_comprehension",
+        "peekOfCode": "def save_cleaned_data(rows, output_file: str):\n    with open(output_file, 'w', newline='', encoding='utf-8') as file:\n        csv_writer = csv.writer(file)\n        for row in rows:\n            csv_writer.writerow(row)\ndef decorator(func):\n    def wrapper(*args, **kwargs):\n        start_time = datetime.now()\n        duration: float = 0.0\n        print(\"Starting the pipeline...\")",
+        "detail": "programs.99_mini_project_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "decorator",
+        "kind": 2,
+        "importPath": "programs.99_mini_project_comprehension",
+        "description": "programs.99_mini_project_comprehension",
+        "peekOfCode": "def decorator(func):\n    def wrapper(*args, **kwargs):\n        start_time = datetime.now()\n        duration: float = 0.0\n        print(\"Starting the pipeline...\")\n        func(*args, **kwargs)\n        end_time = datetime.now()\n        duration = (end_time - start_time).total_seconds()\n        print(f\"Total rows processed: {total_row}\")\n        print(f\"End time: {end_time}\")",
+        "detail": "programs.99_mini_project_comprehension",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "programs.99_mini_project_comprehension",
+        "description": "programs.99_mini_project_comprehension",
+        "peekOfCode": "def main():\n    rows = load_csv(path)\n    cleaned_rows = clean_data(rows)\n    save_cleaned_data(cleaned_rows, path_cleaned)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "programs.99_mini_project_comprehension",
+        "documentation": {}
+    }
+]

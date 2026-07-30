@@ -1,0 +1,537 @@
+2026-07-28 09:30:24,838 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 09:30:26,287 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 09:30:27,539 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 09:30:28,803 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 09:30:29,525 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 09:30:30,248 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 09:30:31,433 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 09:30:32,155 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 09:30:32,866 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 09:30:34,065 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 09:30:35,230 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 09:31:37,778 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 09:31:39,175 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 09:34:38,979 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 09:34:50,074 | ERROR    | src.extract.qa_extractor | Error occurred while extracting from https://api.openaq.org/v3/locations: HTTPSConnectionPool(host='api.openaq.org', port=443): Max retries exceeded with url: /v3/locations?page=1&limit=10 (Caused by NameResolutionError("HTTPSConnection(host='api.openaq.org', port=443): Failed to resolve 'api.openaq.org' ([Errno 11001] getaddrinfo failed)"))
+2026-07-28 09:35:19,843 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 09:35:21,196 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 09:48:39,608 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 09:48:40,754 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 09:56:24,971 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 09:56:29,385 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:04:03,991 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:04:03,991 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:04:05,241 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:05:20,710 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:05:22,220 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:06:09,799 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:06:10,917 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:06:10,917 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:06:10,919 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:06:10,919 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:06:10,919 | INFO     | src.transform.cleaner | Cleaned 10 records
+2026-07-28 10:06:20,725 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:06:21,865 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:06:21,865 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:06:21,868 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:06:21,868 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:06:21,868 | INFO     | src.transform.cleaner | Cleaned 10 records
+2026-07-28 10:06:21,868 | INFO     | src.transform.cleaner | After cleaning, validated 10 records, found 0 invalid records
+2026-07-28 10:06:21,868 | INFO     | src.transform.cleaner | Validated 20 records, found 0 invalid records
+2026-07-28 10:09:38,123 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:09:42,688 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:09:42,688 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:09:42,691 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:09:42,691 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:09:42,691 | INFO     | src.transform.cleaner | Cleaned 10 records
+2026-07-28 10:09:42,691 | INFO     | src.transform.cleaner | After cleaning, validated 10 records, found 0 invalid records
+2026-07-28 10:09:42,691 | INFO     | src.transform.cleaner | Validated 20 records, found 0 invalid records
+2026-07-28 10:20:55,198 | INFO     | src.load.loader | Loading data
+2026-07-28 10:20:55,198 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:20:56,429 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:20:56,429 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:20:56,429 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:20:56,429 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:20:56,429 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:20:56,429 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:20:56,429 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:25:58,142 | INFO     | src.load.loader | Loading data
+2026-07-28 10:25:58,142 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:25:59,323 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:25:59,323 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:25:59,323 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:25:59,323 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:25:59,323 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:25:59,323 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:25:59,323 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:26:43,750 | INFO     | src.load.loader | Loading data
+2026-07-28 10:26:43,750 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:26:44,827 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:26:44,827 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:26:44,829 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:26:44,829 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:26:44,829 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:26:44,829 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:26:44,829 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:40:14,524 | INFO     | src.load.loader | Loading data
+2026-07-28 10:40:14,524 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:40:15,826 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:40:15,826 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:40:15,827 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:40:15,827 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:40:15,827 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:40:15,827 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:40:15,827 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:40:53,195 | INFO     | src.load.loader | Loading data
+2026-07-28 10:40:53,195 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:40:54,334 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:40:54,334 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:40:54,350 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:40:54,350 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:40:54,350 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:40:54,350 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:40:54,350 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:44:56,234 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:44:57,413 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:44:57,421 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:44:57,423 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:44:57,423 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:44:57,423 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:44:57,423 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:44:57,423 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:44:57,424 | INFO     | src.load.loader | Loading data
+2026-07-28 10:44:57,424 | WARNING  | src.load.loader | No data to load
+2026-07-28 10:45:40,553 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:45:41,681 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:45:41,681 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:45:41,687 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:45:41,687 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:45:41,687 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:45:41,687 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:45:41,687 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:45:41,687 | INFO     | src.load.loader | Loading data
+2026-07-28 10:46:11,598 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:46:12,897 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:46:12,897 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:46:12,902 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:46:12,902 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:46:12,902 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:46:12,902 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:46:12,902 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:46:12,902 | INFO     | src.load.loader | Loading data
+2026-07-28 10:46:28,770 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:46:29,840 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:46:29,840 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:46:29,840 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:46:29,840 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:46:29,840 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:46:29,840 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:46:29,840 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:46:29,840 | INFO     | src.load.loader | Loading data
+2026-07-28 10:46:50,034 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:46:51,130 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:46:51,130 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:46:51,130 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:46:51,130 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:46:51,130 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:46:51,130 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:46:51,130 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:46:51,130 | INFO     | src.load.loader | Loading data
+2026-07-28 10:47:51,827 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:47:53,097 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:47:53,097 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:47:53,100 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:47:53,100 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:47:53,100 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:47:53,100 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:47:53,100 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:47:53,101 | INFO     | src.load.loader | Loading data
+2026-07-28 10:52:54,919 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:52:56,037 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:52:56,037 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 10:52:56,038 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:52:56,038 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 10:52:56,038 | INFO     | src.transform.cleaner | Cleaned 0 records
+2026-07-28 10:52:56,038 | INFO     | src.transform.cleaner | After cleaning, validated 0 records, found 0 invalid records
+2026-07-28 10:52:56,038 | INFO     | src.transform.cleaner | Validated 10 records, found 0 invalid records
+2026-07-28 10:52:56,038 | INFO     | src.load.loader | Loading data
+2026-07-28 10:54:24,807 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 10:54:25,947 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 10:54:25,947 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:00:49,551 | INFO     | src.load.loader | Loading data
+2026-07-28 11:01:10,014 | INFO     | src.load.loader | Loading data
+2026-07-28 11:01:47,252 | INFO     | src.load.loader | Loading data
+2026-07-28 11:01:47,253 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:01:48,400 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:01:48,400 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:03:12,944 | INFO     | src.load.loader | Loading data
+2026-07-28 11:03:46,924 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:03:48,114 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:03:48,114 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:04:45,838 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:04:46,915 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:04:46,915 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:07:18,349 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:07:19,539 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:07:19,539 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:17:13,741 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:17:19,033 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:17:19,033 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:17:19,033 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:17:19,033 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:17:19,033 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:17:19,033 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:17:59,211 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:18:00,311 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:18:00,311 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:18:00,311 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:18:00,311 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:18:00,311 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:18:00,311 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:19:48,940 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:19:50,205 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:19:50,205 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:19:50,210 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:19:50,210 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:19:50,210 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:19:50,210 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:27:34,729 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:27:34,729 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:27:35,889 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:27:35,889 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:27:35,889 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:27:35,889 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:27:35,889 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:27:35,889 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:30:20,094 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:30:20,094 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:30:21,274 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:30:21,274 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:30:21,274 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:30:21,274 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:30:21,274 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:30:21,274 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:30:21,274 | ERROR    | src.load.loader | Error occurred while loading data: [Errno 13] Permission denied: './data/cleaned/'
+2026-07-28 11:30:37,538 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:30:37,538 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:30:38,663 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:30:38,663 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:30:38,663 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:30:38,663 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:30:38,663 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:30:38,663 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:30:38,663 | ERROR    | src.load.loader | Error occurred while loading data: [Errno 13] Permission denied: './data/cleaned/'
+2026-07-28 11:33:15,770 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:33:15,770 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:33:24,710 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:34:01,240 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:34:01,240 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:34:02,372 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:34:17,718 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:34:18,857 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:34:18,857 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:34:18,857 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:34:18,857 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:34:18,857 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:34:18,857 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:34:18,857 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:34:18,857 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:34:45,650 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:34:45,650 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:34:46,763 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:37:05,602 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:37:09,397 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:37:39,306 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:37:39,306 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:37:40,498 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:37:57,375 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:37:57,380 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:37:58,457 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:38:55,163 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:38:55,163 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:38:56,312 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:40:23,088 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:40:24,294 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:40:24,299 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:40:24,299 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:40:24,299 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:40:24,299 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:40:24,299 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:40:24,299 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:40:24,299 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:41:42,705 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:41:43,906 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:41:43,906 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:41:43,906 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:41:43,906 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:41:43,906 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:41:43,906 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:41:43,906 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:41:43,906 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:44:52,522 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:44:53,684 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:44:53,686 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:44:53,686 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:44:53,686 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:44:53,689 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:44:53,689 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:44:53,689 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:44:53,689 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:45:33,398 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:45:34,460 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:45:34,462 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:45:34,462 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:45:34,462 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:45:34,462 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:45:34,462 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:45:34,462 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:45:34,462 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:45:50,492 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:45:51,584 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:45:51,585 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:45:51,585 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:45:51,585 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:45:51,586 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:45:51,586 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:45:51,586 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:45:51,586 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:46:50,796 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:46:51,939 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:46:51,942 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:46:51,942 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:46:51,942 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:46:51,942 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:46:51,942 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 11:46:51,942 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:46:51,942 | WARNING  | src.load.loader | No data to load
+2026-07-28 11:47:22,735 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:47:22,735 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:47:23,871 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:47:23,873 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:47:23,873 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:47:23,873 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:47:23,873 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:47:23,873 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:47:23,875 | ERROR    | src.load.loader | Error occurred while loading data: [Errno 13] Permission denied: './data/cleaned/'
+2026-07-28 11:48:06,574 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:48:06,574 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:48:07,773 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:48:07,774 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:48:07,774 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:48:07,774 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:48:07,775 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:48:07,775 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:48:07,776 | ERROR    | src.load.loader | Error occurred while loading data: [Errno 13] Permission denied: './data/cleaned/'
+2026-07-28 11:48:28,973 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:48:28,973 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:48:30,043 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:48:30,045 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:48:30,045 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:48:30,045 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:48:30,045 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:48:30,045 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:48:30,046 | ERROR    | src.load.loader | Error occurred while loading data: [Errno 13] Permission denied: './data/cleaned/'
+2026-07-28 11:50:42,685 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:50:42,685 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:50:43,933 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:50:43,933 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:50:43,933 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:50:43,933 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:50:43,936 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:50:43,936 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:50:43,936 | INFO     | src.load.loader | Data loaded successfully to ./data/cleaned/wheather_cleaned.csv
+2026-07-28 11:55:35,759 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:55:35,759 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:55:36,917 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:55:36,917 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:55:36,917 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:55:36,917 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:55:36,917 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:55:36,917 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:55:36,917 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 11:55:43,377 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:55:43,377 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:55:44,498 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:55:44,498 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:55:44,498 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:55:44,498 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:55:44,498 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:55:44,498 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:55:44,498 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 11:56:02,753 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:56:02,753 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:56:03,339 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:56:03,340 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:56:03,341 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:56:03,341 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:56:03,341 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:56:03,341 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:56:03,342 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 11:56:14,443 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:56:14,443 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:56:15,488 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:56:15,493 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:56:15,493 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:56:15,493 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:56:15,493 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:56:15,493 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:56:15,493 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 11:56:19,118 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 11:56:19,118 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 11:56:20,213 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 11:56:20,213 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:56:20,213 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 11:56:20,213 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 11:56:20,213 | INFO     | src.transform.cleaner | Validated Finish | Record Success 10 | Record Failed 0
+2026-07-28 11:56:20,213 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 11:56:20,213 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 13:23:32,726 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 13:23:32,730 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 13:23:33,510 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 13:23:34,092 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 13:23:34,665 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 13:23:35,720 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 13:23:37,020 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 13:23:37,590 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 13:23:38,410 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 13:23:39,000 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 13:23:39,559 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 13:23:40,139 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 13:23:40,139 | INFO     | src.transform.cleaner | Validated Finish | Record Success 100 | Record Failed 0
+2026-07-28 13:23:40,139 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 13:23:40,139 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 13:23:40,139 | INFO     | src.transform.cleaner | Validated Finish | Record Success 100 | Record Failed 0
+2026-07-28 13:23:40,139 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 13:23:40,139 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 13:27:04,571 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 13:29:23,761 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 13:29:23,761 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 13:29:23,761 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 13:29:25,031 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 13:29:25,629 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 13:29:26,221 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 13:29:27,571 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 13:29:28,853 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 13:29:29,981 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 13:29:31,081 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 13:29:31,704 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 13:29:32,321 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 13:29:33,400 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 13:29:33,400 | INFO     | src.transform.cleaner | Validated Finish | Record Success 100 | Record Failed 0
+2026-07-28 13:29:33,400 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 13:29:33,400 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 13:29:33,400 | INFO     | src.transform.cleaner | Validated Finish | Record Success 100 | Record Failed 0
+2026-07-28 13:29:33,400 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 13:29:33,410 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 13:29:33,411 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 13:30:06,752 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 13:30:06,752 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 13:30:06,752 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 13:30:07,864 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 13:30:09,317 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 13:30:09,951 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 13:30:11,047 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 13:30:11,668 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 13:30:12,808 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 13:30:13,937 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 13:30:14,629 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 13:30:15,260 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 13:30:15,881 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 13:30:15,881 | INFO     | src.transform.cleaner | Validated Finish | Record Success 100 | Record Failed 0
+2026-07-28 13:30:15,882 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 13:30:15,882 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 13:30:15,882 | INFO     | src.transform.cleaner | Validated Finish | Record Success 100 | Record Failed 0
+2026-07-28 13:30:15,882 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 13:30:15,884 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 13:30:15,884 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 13:30:57,137 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 13:30:57,137 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 13:30:57,137 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 13:30:58,523 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 13:30:59,839 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 13:31:00,461 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 13:31:01,120 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 13:31:01,706 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 13:31:02,323 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 13:31:02,937 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 13:31:03,587 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 13:31:04,227 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 13:31:04,847 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 13:31:04,847 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 13:31:04,847 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 13:31:04,847 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 13:31:04,852 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 13:31:04,852 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 13:31:04,852 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 13:31:04,852 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 13:36:48,139 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 13:36:48,139 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 13:36:48,139 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 13:36:49,615 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 13:36:50,269 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 13:36:51,665 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 13:36:53,033 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 13:36:53,696 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 13:36:55,056 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 13:36:55,715 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 13:36:57,076 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 13:36:57,775 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 13:36:58,417 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 13:36:58,417 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 13:36:58,417 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 13:36:58,418 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 13:36:58,420 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 13:36:58,420 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 13:36:58,421 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 13:36:58,422 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 14:10:02,497 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 14:10:02,497 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 14:10:03,967 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 14:10:05,302 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 14:10:06,647 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 14:10:07,291 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 14:10:12,012 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 14:10:13,311 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 14:10:13,922 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 14:10:14,540 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 14:10:15,853 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 14:10:16,471 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 14:10:16,471 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 14:10:16,477 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:10:16,477 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 14:10:16,483 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 14:10:16,483 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 14:11:13,068 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 14:11:13,068 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations
+2026-07-28 14:11:14,588 | INFO     | src.extract.qa_extractor | Extracted data from page 1
+2026-07-28 14:11:15,939 | INFO     | src.extract.qa_extractor | Extracted data from page 2
+2026-07-28 14:11:16,551 | INFO     | src.extract.qa_extractor | Extracted data from page 3
+2026-07-28 14:11:17,221 | INFO     | src.extract.qa_extractor | Extracted data from page 4
+2026-07-28 14:11:17,819 | INFO     | src.extract.qa_extractor | Extracted data from page 5
+2026-07-28 14:11:18,432 | INFO     | src.extract.qa_extractor | Extracted data from page 6
+2026-07-28 14:11:19,043 | INFO     | src.extract.qa_extractor | Extracted data from page 7
+2026-07-28 14:11:19,660 | INFO     | src.extract.qa_extractor | Extracted data from page 8
+2026-07-28 14:11:20,296 | INFO     | src.extract.qa_extractor | Extracted data from page 9
+2026-07-28 14:11:20,946 | INFO     | src.extract.qa_extractor | Extracted data from page 10
+2026-07-28 14:11:20,946 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 14:11:20,951 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:11:20,951 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 14:11:20,951 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 14:11:20,954 | INFO     | src.transform.cleaner | Validated Finish | Record Success 300 | Record Failed 0
+2026-07-28 14:11:20,954 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 14:11:20,956 | INFO     | src.load.loader | Data loaded successfully to data\cleaned\wheather_cleaned.csv
+2026-07-28 14:11:20,957 | INFO     | src.pipeline | QA Pipeline Finished
+2026-07-28 14:13:19,917 | INFO     | src.pipeline | Starting QA Pipeline
+2026-07-28 14:13:19,918 | INFO     | src.extract.qa_extractor | Extracting data from https://api.openaq.org/v3/locations11
+2026-07-28 14:13:21,028 | ERROR    | src.extract.qa_extractor | Error occurred while fetching data from https://api.openaq.org/v3/locations11 on page 1: 404 Client Error: Not Found for url: https://api.openaq.org/v3/locations11?page=1&limit=30
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Validating data
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Cleaning data
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Cleaning Data Finish
+2026-07-28 14:13:21,043 | INFO     | src.transform.cleaner | Validated Finish | Record Success 0 | Record Failed 0
+2026-07-28 14:13:21,043 | INFO     | src.load.loader | Starting Loading Data to File
+2026-07-28 14:13:21,043 | WARNING  | src.load.loader | No data to load
+2026-07-28 14:13:21,043 | INFO     | src.pipeline | QA Pipeline Finished
