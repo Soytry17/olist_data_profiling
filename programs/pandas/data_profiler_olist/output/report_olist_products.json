@@ -1,0 +1,253 @@
+{
+  "table_name": "olist_products",
+  "structure": {
+    "n_rows": 32951,
+    "n_cols": 9,
+    "total_cells": 296559,
+    "total_nulls": 2448,
+    "overall_null_pct": 0.83,
+    "columns": [
+      {
+        "name": "product_id",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 32951,
+        "flag": ""
+      },
+      {
+        "name": "product_category_name",
+        "dtype": "str",
+        "null_count": 610,
+        "null_pct": 1.9,
+        "unique": 73,
+        "flag": "has nulls"
+      },
+      {
+        "name": "product_name_lenght",
+        "dtype": "float64",
+        "null_count": 610,
+        "null_pct": 1.9,
+        "unique": 66,
+        "flag": "has nulls"
+      },
+      {
+        "name": "product_description_lenght",
+        "dtype": "float64",
+        "null_count": 610,
+        "null_pct": 1.9,
+        "unique": 2960,
+        "flag": "has nulls"
+      },
+      {
+        "name": "product_photos_qty",
+        "dtype": "float64",
+        "null_count": 610,
+        "null_pct": 1.9,
+        "unique": 19,
+        "flag": "has nulls"
+      },
+      {
+        "name": "product_weight_g",
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.0,
+        "unique": 2204,
+        "flag": ""
+      },
+      {
+        "name": "product_length_cm",
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.0,
+        "unique": 99,
+        "flag": ""
+      },
+      {
+        "name": "product_height_cm",
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.0,
+        "unique": 102,
+        "flag": ""
+      },
+      {
+        "name": "product_width_cm",
+        "dtype": "float64",
+        "null_count": 2,
+        "null_pct": 0.0,
+        "unique": 95,
+        "flag": ""
+      }
+    ]
+  },
+  "content": {
+    "columns": {
+      "product_id": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "1e9e8ef04dbcff4541ed26657ea517e5",
+            "count": 1
+          },
+          {
+            "value": "3aa071139cb16b67ca9e5dea641aaa2f",
+            "count": 1
+          },
+          {
+            "value": "96bd76ec8810374ed1b65e291975717f",
+            "count": 1
+          },
+          {
+            "value": "cef67bcfe19066a932b7673e239eb23d",
+            "count": 1
+          },
+          {
+            "value": "9dc1a7de274444849c219cff195d0b71",
+            "count": 1
+          }
+        ]
+      },
+      "product_category_name": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "cama_mesa_banho",
+            "count": 3029
+          },
+          {
+            "value": "esporte_lazer",
+            "count": 2867
+          },
+          {
+            "value": "moveis_decoracao",
+            "count": 2657
+          },
+          {
+            "value": "beleza_saude",
+            "count": 2444
+          },
+          {
+            "value": "utilidades_domesticas",
+            "count": 2335
+          }
+        ]
+      },
+      "product_name_lenght": {
+        "type": "numeric",
+        "min": 5.0,
+        "max": 76.0,
+        "mean": 48.4769,
+        "median": 51.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "product_description_lenght": {
+        "type": "numeric",
+        "min": 4.0,
+        "max": 3992.0,
+        "mean": 771.4953,
+        "median": 595.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "product_photos_qty": {
+        "type": "numeric",
+        "min": 1.0,
+        "max": 20.0,
+        "mean": 2.189,
+        "median": 1.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "product_weight_g": {
+        "type": "numeric",
+        "min": 0.0,
+        "max": 40425.0,
+        "mean": 2276.4725,
+        "median": 700.0,
+        "negatives": 0,
+        "zeros": 4
+      },
+      "product_length_cm": {
+        "type": "numeric",
+        "min": 7.0,
+        "max": 105.0,
+        "mean": 30.8151,
+        "median": 25.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "product_height_cm": {
+        "type": "numeric",
+        "min": 2.0,
+        "max": 105.0,
+        "mean": 16.9377,
+        "median": 13.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "product_width_cm": {
+        "type": "numeric",
+        "min": 6.0,
+        "max": 118.0,
+        "mean": 23.1967,
+        "median": 20.0,
+        "negatives": 0,
+        "zeros": 0
+      }
+    }
+  },
+  "quality": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "score": 100.0,
+    "checks": [
+      {
+        "check": "row_count",
+        "status": "PASS",
+        "detail": "32951 rows (min required: 100)"
+      },
+      {
+        "check": "unique",
+        "column": "product_id",
+        "status": "PASS",
+        "detail": "no duplicates"
+      },
+      {
+        "check": "not_null",
+        "column": "product_id",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_negative",
+        "column": "product_weight_g",
+        "status": "PASS",
+        "detail": "no negatives"
+      },
+      {
+        "check": "not_negative",
+        "column": "product_length_cm",
+        "status": "PASS",
+        "detail": "no negatives"
+      },
+      {
+        "check": "not_negative",
+        "column": "product_height_cm",
+        "status": "PASS",
+        "detail": "no negatives"
+      },
+      {
+        "check": "not_negative",
+        "column": "product_width_cm",
+        "status": "PASS",
+        "detail": "no negatives"
+      }
+    ]
+  },
+  "relationship": {
+    "relationships": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "table_name": "product_category_name_translation",
+  "structure": {
+    "n_rows": 71,
+    "n_cols": 2,
+    "total_cells": 142,
+    "total_nulls": 0,
+    "overall_null_pct": 0.0,
+    "columns": [
+      {
+        "name": "product_category_name",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 71,
+        "flag": ""
+      },
+      {
+        "name": "product_category_name_english",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 71,
+        "flag": ""
+      }
+    ]
+  },
+  "content": {
+    "columns": {
+      "product_category_name": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "beleza_saude",
+            "count": 1
+          },
+          {
+            "value": "informatica_acessorios",
+            "count": 1
+          },
+          {
+            "value": "automotivo",
+            "count": 1
+          },
+          {
+            "value": "cama_mesa_banho",
+            "count": 1
+          },
+          {
+            "value": "moveis_decoracao",
+            "count": 1
+          }
+        ]
+      },
+      "product_category_name_english": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "health_beauty",
+            "count": 1
+          },
+          {
+            "value": "computers_accessories",
+            "count": 1
+          },
+          {
+            "value": "auto",
+            "count": 1
+          },
+          {
+            "value": "bed_bath_table",
+            "count": 1
+          },
+          {
+            "value": "furniture_decor",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "quality": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "score": 100.0,
+    "checks": [
+      {
+        "check": "row_count",
+        "status": "PASS",
+        "detail": "71 rows (min required: 10)"
+      },
+      {
+        "check": "unique",
+        "column": "product_category_name",
+        "status": "PASS",
+        "detail": "no duplicates"
+      },
+      {
+        "check": "not_null",
+        "column": "product_category_name",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "product_category_name_english",
+        "status": "PASS",
+        "detail": "no nulls"
+      }
+    ]
+  },
+  "relationship": {
+    "relationships": []
+  }
+}

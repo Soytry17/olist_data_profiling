@@ -1,0 +1,248 @@
+{
+  "table_name": "olist_orders",
+  "structure": {
+    "n_rows": 99441,
+    "n_cols": 8,
+    "total_cells": 795528,
+    "total_nulls": 4908,
+    "overall_null_pct": 0.62,
+    "columns": [
+      {
+        "name": "order_id",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 99441,
+        "flag": ""
+      },
+      {
+        "name": "customer_id",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 99441,
+        "flag": ""
+      },
+      {
+        "name": "order_status",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 8,
+        "flag": ""
+      },
+      {
+        "name": "order_purchase_timestamp",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 98875,
+        "flag": ""
+      },
+      {
+        "name": "order_approved_at",
+        "dtype": "str",
+        "null_count": 160,
+        "null_pct": 0.2,
+        "unique": 90733,
+        "flag": "has nulls"
+      },
+      {
+        "name": "order_delivered_carrier_date",
+        "dtype": "str",
+        "null_count": 1783,
+        "null_pct": 1.8,
+        "unique": 81018,
+        "flag": "has nulls"
+      },
+      {
+        "name": "order_delivered_customer_date",
+        "dtype": "str",
+        "null_count": 2965,
+        "null_pct": 3.0,
+        "unique": 95664,
+        "flag": "has nulls"
+      },
+      {
+        "name": "order_estimated_delivery_date",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 459,
+        "flag": ""
+      }
+    ]
+  },
+  "content": {
+    "columns": {
+      "order_id": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "e481f51cbdc54678b7cc49136f2d6af7",
+            "count": 1
+          },
+          {
+            "value": "53cdb2fc8bc7dce0b6741e2150273451",
+            "count": 1
+          },
+          {
+            "value": "47770eb9100c2d0c44946d9cf07ec65d",
+            "count": 1
+          },
+          {
+            "value": "949d5b44dbf5de918fe9c16f97b45f8a",
+            "count": 1
+          },
+          {
+            "value": "ad21c59c0840e6cb83a9ceb5573f8159",
+            "count": 1
+          }
+        ]
+      },
+      "customer_id": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "9ef432eb6251297304e76186b10a928d",
+            "count": 1
+          },
+          {
+            "value": "b0830fb4747a6c6d20dea0b8c802d7ef",
+            "count": 1
+          },
+          {
+            "value": "41ce2a54c0b03bf3443c3d931a367089",
+            "count": 1
+          },
+          {
+            "value": "f88197465ea7920adcdbec7375364d82",
+            "count": 1
+          },
+          {
+            "value": "8ab97904e6daea8866dbdbc4fb7aad2c",
+            "count": 1
+          }
+        ]
+      },
+      "order_status": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "delivered",
+            "count": 96478
+          },
+          {
+            "value": "shipped",
+            "count": 1107
+          },
+          {
+            "value": "canceled",
+            "count": 625
+          },
+          {
+            "value": "unavailable",
+            "count": 609
+          },
+          {
+            "value": "invoiced",
+            "count": 314
+          }
+        ]
+      },
+      "order_purchase_timestamp": {
+        "type": "date",
+        "earliest": "2016-09-04",
+        "latest": "2018-10-17",
+        "future": 0
+      },
+      "order_approved_at": {
+        "type": "date",
+        "earliest": "2016-09-15",
+        "latest": "2018-09-03",
+        "future": 0
+      },
+      "order_delivered_carrier_date": {
+        "type": "date",
+        "earliest": "2016-10-08",
+        "latest": "2018-09-11",
+        "future": 0
+      },
+      "order_delivered_customer_date": {
+        "type": "date",
+        "earliest": "2016-10-11",
+        "latest": "2018-10-17",
+        "future": 0
+      },
+      "order_estimated_delivery_date": {
+        "type": "date",
+        "earliest": "2016-09-30",
+        "latest": "2018-11-12",
+        "future": 0
+      }
+    }
+  },
+  "quality": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "score": 100.0,
+    "checks": [
+      {
+        "check": "row_count",
+        "status": "PASS",
+        "detail": "99441 rows (min required: 1000)"
+      },
+      {
+        "check": "unique",
+        "column": "order_id",
+        "status": "PASS",
+        "detail": "no duplicates"
+      },
+      {
+        "check": "not_null",
+        "column": "order_id",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "customer_id",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "order_status",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "order_purchase_timestamp",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "allowed_values",
+        "column": "order_status",
+        "status": "PASS",
+        "detail": "all values valid"
+      }
+    ]
+  },
+  "relationship": {
+    "relationships": [
+      {
+        "fk_col": "customer_id",
+        "ref_table": "olist_customers",
+        "ref_col": "customer_id",
+        "join_rate": 100.0,
+        "matched": 99441,
+        "orphans": 0,
+        "orphan_vals": [],
+        "status": "PASS"
+      }
+    ]
+  }
+}

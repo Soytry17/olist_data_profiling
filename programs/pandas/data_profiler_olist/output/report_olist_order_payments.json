@@ -1,0 +1,214 @@
+{
+  "table_name": "olist_order_payments",
+  "structure": {
+    "n_rows": 103886,
+    "n_cols": 5,
+    "total_cells": 519430,
+    "total_nulls": 0,
+    "overall_null_pct": 0.0,
+    "columns": [
+      {
+        "name": "order_id",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 99440,
+        "flag": ""
+      },
+      {
+        "name": "payment_sequential",
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 29,
+        "flag": ""
+      },
+      {
+        "name": "payment_type",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 5,
+        "flag": ""
+      },
+      {
+        "name": "payment_installments",
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 24,
+        "flag": ""
+      },
+      {
+        "name": "payment_value",
+        "dtype": "float64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 29077,
+        "flag": ""
+      }
+    ]
+  },
+  "content": {
+    "columns": {
+      "order_id": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "fa65dad1b0e818e3ccc5cb0e39231352",
+            "count": 29
+          },
+          {
+            "value": "ccf804e764ed5650cd8759557269dc13",
+            "count": 26
+          },
+          {
+            "value": "285c2e15bebd4ac83635ccc563dc71f4",
+            "count": 22
+          },
+          {
+            "value": "895ab968e7bb0d5659d16cd74cd1650c",
+            "count": 21
+          },
+          {
+            "value": "ee9ca989fc93ba09a6eddc250ce01742",
+            "count": 19
+          }
+        ]
+      },
+      "payment_sequential": {
+        "type": "numeric",
+        "min": 1.0,
+        "max": 29.0,
+        "mean": 1.0927,
+        "median": 1.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "payment_type": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "credit_card",
+            "count": 76795
+          },
+          {
+            "value": "boleto",
+            "count": 19784
+          },
+          {
+            "value": "voucher",
+            "count": 5775
+          },
+          {
+            "value": "debit_card",
+            "count": 1529
+          },
+          {
+            "value": "not_defined",
+            "count": 3
+          }
+        ]
+      },
+      "payment_installments": {
+        "type": "numeric",
+        "min": 0.0,
+        "max": 24.0,
+        "mean": 2.8533,
+        "median": 1.0,
+        "negatives": 0,
+        "zeros": 2
+      },
+      "payment_value": {
+        "type": "numeric",
+        "min": 0.0,
+        "max": 13664.08,
+        "mean": 154.1004,
+        "median": 100.0,
+        "negatives": 0,
+        "zeros": 9
+      }
+    }
+  },
+  "quality": {
+    "passed": 10,
+    "failed": 0,
+    "total": 10,
+    "score": 100.0,
+    "checks": [
+      {
+        "check": "row_count",
+        "status": "PASS",
+        "detail": "103886 rows (min required: 1000)"
+      },
+      {
+        "check": "composite_key",
+        "column": "order_id + payment_sequential",
+        "status": "PASS",
+        "detail": "no duplicates"
+      },
+      {
+        "check": "not_null",
+        "column": "order_id",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "payment_sequential",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "payment_type",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "payment_installments",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "payment_value",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_negative",
+        "column": "payment_value",
+        "status": "PASS",
+        "detail": "no negatives"
+      },
+      {
+        "check": "not_negative",
+        "column": "payment_installments",
+        "status": "PASS",
+        "detail": "no negatives"
+      },
+      {
+        "check": "allowed_values",
+        "column": "payment_type",
+        "status": "PASS",
+        "detail": "all values valid"
+      }
+    ]
+  },
+  "relationship": {
+    "relationships": [
+      {
+        "fk_col": "order_id",
+        "ref_table": "olist_orders",
+        "ref_col": "order_id",
+        "join_rate": 100.0,
+        "matched": 103886,
+        "orphans": 0,
+        "orphan_vals": [],
+        "status": "PASS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "table_name": "olist_geolocation",
+  "structure": {
+    "n_rows": 1000163,
+    "n_cols": 5,
+    "total_cells": 5000815,
+    "total_nulls": 0,
+    "overall_null_pct": 0.0,
+    "columns": [
+      {
+        "name": "geolocation_zip_code_prefix",
+        "dtype": "int64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 19015,
+        "flag": ""
+      },
+      {
+        "name": "geolocation_lat",
+        "dtype": "float64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 717360,
+        "flag": ""
+      },
+      {
+        "name": "geolocation_lng",
+        "dtype": "float64",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 717613,
+        "flag": ""
+      },
+      {
+        "name": "geolocation_city",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 8011,
+        "flag": ""
+      },
+      {
+        "name": "geolocation_state",
+        "dtype": "str",
+        "null_count": 0,
+        "null_pct": 0.0,
+        "unique": 27,
+        "flag": ""
+      }
+    ]
+  },
+  "content": {
+    "columns": {
+      "geolocation_zip_code_prefix": {
+        "type": "numeric",
+        "min": 1001.0,
+        "max": 99990.0,
+        "mean": 36574.1665,
+        "median": 26530.0,
+        "negatives": 0,
+        "zeros": 0
+      },
+      "geolocation_lat": {
+        "type": "numeric",
+        "min": -36.6054,
+        "max": 45.0659,
+        "mean": -21.1762,
+        "median": -22.9194,
+        "negatives": 998827,
+        "zeros": 0
+      },
+      "geolocation_lng": {
+        "type": "numeric",
+        "min": -101.4668,
+        "max": 121.1054,
+        "mean": -46.3905,
+        "median": -46.6379,
+        "negatives": 1000160,
+        "zeros": 0
+      },
+      "geolocation_city": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "sao paulo",
+            "count": 135800
+          },
+          {
+            "value": "rio de janeiro",
+            "count": 62151
+          },
+          {
+            "value": "belo horizonte",
+            "count": 27805
+          },
+          {
+            "value": "s\u00e3o paulo",
+            "count": 24918
+          },
+          {
+            "value": "curitiba",
+            "count": 16593
+          }
+        ]
+      },
+      "geolocation_state": {
+        "type": "text",
+        "top_values": [
+          {
+            "value": "SP",
+            "count": 404268
+          },
+          {
+            "value": "MG",
+            "count": 126336
+          },
+          {
+            "value": "RJ",
+            "count": 121169
+          },
+          {
+            "value": "RS",
+            "count": 61851
+          },
+          {
+            "value": "PR",
+            "count": 57859
+          }
+        ]
+      }
+    }
+  },
+  "quality": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "score": 100.0,
+    "checks": [
+      {
+        "check": "row_count",
+        "status": "PASS",
+        "detail": "1000163 rows (min required: 1000)"
+      },
+      {
+        "check": "not_null",
+        "column": "geolocation_zip_code_prefix",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "geolocation_lat",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "geolocation_lng",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "geolocation_city",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "not_null",
+        "column": "geolocation_state",
+        "status": "PASS",
+        "detail": "no nulls"
+      },
+      {
+        "check": "allowed_values",
+        "column": "geolocation_state",
+        "status": "PASS",
+        "detail": "all values valid"
+      }
+    ]
+  },
+  "relationship": {
+    "relationships": []
+  }
+}
